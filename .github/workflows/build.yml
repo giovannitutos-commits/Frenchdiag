@@ -37,6 +37,27 @@ jobs:
           FD_KEY_ALIAS: ${{ secrets.FD_KEY_ALIAS }}
           FD_KEY_PASSWORD: ${{ secrets.FD_KEY_PASSWORD }}
         run: gradle clean :app:assembleRelease :app:testReleaseUnitTest --tests '*AdaptiveDock326Test' --tests '*DtcTargets349Test' --tests '*DtcTargets349UiTest' --tests '*TurboVacuumTest' --tests '*HomeVacuum352Test' --tests '*RequestedPressure353Test' --tests '*SessionCatalog355Test' --tests '*Records355UiTest' --tests '*GForce355Test' --tests '*RecordingScope354Test' --tests '*RecordingScope354UiTest' --tests '*RsPointer353UiTest' --tests '*MeterCustom348Test' --tests '*MeterCustom348UiTest' --tests '*MeterPosition350UiTest' --tests '*MeterBar351UiTest' --tests '*MeterEditor346Test' --tests '*Appearance332Test' --tests '*AppearanceCrashTest' --tests '*LauncherIconTest' --tests '*LayoutFilesTest' --tests '*PersonalizationBackupTest' --tests '*CarReleaseConfigurationTest' --tests '*DtcGuide*' --no-build-cache
+      - name: Resumo dos testes que falharam
+        if: failure()
+        run: |
+          python3 - <<'PY'
+          import glob, xml.etree.ElementTree as ET
+          n = 0
+          for f in sorted(glob.glob('app/build/test-results/**/*.xml', recursive=True)):
+              try:
+                  root = ET.parse(f).getroot()
+              except Exception:
+                  continue
+              for case in root.iter('testcase'):
+                  bad = case.find('failure')
+                  if bad is None:
+                      bad = case.find('error')
+                  if bad is not None:
+                      n += 1
+                      msg = ((bad.get('message') or '') + ' ' + (bad.text or '')).replace('%', ' ').replace('\r', ' ').replace('\n', ' | ')[:900]
+                      print('::error title=' + case.get('classname', '') + '.' + case.get('name', '') + '::' + msg)
+          print('testes com falha:', n)
+          PY
       - if: ${{ inputs.full_tests }}
         run: gradle :app:testReleaseUnitTest --no-build-cache
       - run: python3 tools/verify_apk.py app/build/outputs/apk/release/app-release.apk --report app/build/reports/apk-integrity.json
