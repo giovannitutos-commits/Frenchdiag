@@ -67,6 +67,7 @@ internal val LocalSharedVisibility320=staticCompositionLocalOf<AnimatedVisibilit
       Text(vehicleModuleName(selected.activeProfile?.category ?: selected.category),style=MaterialTheme.typography.titleMedium)
       Text(fault?.description ?: "Consulte a definição aplicável à ECU do veículo.")
       Text(fault?.let{diagnosticStatus(it,usesUdsFaultStatus(selected.activeProfile)).label} ?: "Status não classificado")
+      DtcSeverityChip(br.com.frenchdiag.data.DtcGuide.lookup(code,(selected.activeProfile?.category ?: selected.category)==0,selected.activeProfile?.name?.startsWith("MED17")==true)?.severity)
       fault?.detail?.takeIf{it.isNotBlank()}?.let{Text(it)}
       DtcGuidanceContent(code,(selected.activeProfile?.category ?: selected.category)==0,selected.activeProfile?.name?.startsWith("MED17")==true)
       Text("Código bruto: ${fault?.rawCode ?: code} · Status ECU: ${fault?.status ?: "—"}",style=MaterialTheme.typography.bodySmall)

@@ -100,6 +100,7 @@ import br.com.frenchdiag.data.*
                             Icon(if(code in details)AppMaterialIcons.ExpandLess else AppMaterialIcons.ExpandMore,"Detalhes da falha")
                         }
                         Text(status.label,style=MaterialTheme.typography.labelMedium,color=tint)
+                        DtcSeverityChip(DtcGuide.lookup(code,(state.activeProfile?.category ?: state.category)==0,state.activeProfile?.name?.startsWith("MED17")==true)?.severity)
                         Text(fault?.description ?: DtcGuide.lookup(code,(state.activeProfile?.category ?: state.category)==0)?.meaning ?: "Consulte a definição aplicável à ECU do veículo",style=MaterialTheme.typography.bodyMedium)
                         AnimatedVisibility(code in details){Column(verticalArrangement=Arrangement.spacedBy(8.dp)){
                             if(fault?.detail?.isNotBlank()==true)Text(fault.detail,style=MaterialTheme.typography.bodySmall)
