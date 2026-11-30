@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.GForce355Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:45.252Z" hostname="062dd28c4224" time="0.36">
+  <properties/>
+  <testcase name="rotationAndVerticalMotionAreHandled" classname="br.com.frenchdiag.data.GForce355Test" time="0.099"/>
+  <testcase name="gMeterIsPortableAndMakesNoEcuRequests" classname="br.com.frenchdiag.data.GForce355Test" time="0.091"/>
+  <testcase name="invalidOrUnavailableSensorDoesNotBecomeZeroG" classname="br.com.frenchdiag.data.GForce355Test" time="0.088"/>
+  <testcase name="flatAndUprightPhoneProjectLateralAndLongitudinalG" classname="br.com.frenchdiag.data.GForce355Test" time="0.081"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

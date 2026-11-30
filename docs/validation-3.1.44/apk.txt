@@ -1,0 +1,2 @@
+package: name='br.com.frenchdiag' versionCode='73' versionName='3.1.44' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'
+Signature matches 3.1.43: 4467427b1fc70021135ce5c0be6379cb06ba8557096d5cd73fe599cc141d7cc2

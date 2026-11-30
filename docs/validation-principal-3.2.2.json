@@ -1,0 +1,75 @@
+{
+  "version": "3.2.2",
+  "versionCode": 92,
+  "package": "br.com.frenchdiag",
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.ui.ExpressivePrincipal320Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.CustomMetersTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.ExitActivity320Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.RecordingScope354UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Experience320UiTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Interaction321Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 35,
+  "same_signer_as_3_2_1": true,
+  "signer": "Signer #1 certificate SHA-256 digest: 4467427b1fc70021135ce5c0be6379cb06ba8557096d5cd73fe599cc141d7cc2",
+  "apk": {
+    "apk": "FrenchDiag-3.2.2.apk",
+    "sha256": "066e68e64842e48642a7f2564ad4e0aa341299dcaaeae66df7d757525c67d7df",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 32865,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "source_main_sha256": "3c7d1ae1bbb23bf52c35319adff1b7c744812e1de742529952a7297ecd8881be",
+  "backup_sha256": "5e0028ea761d8df450adb9e3dd84dec17d3befe3b20d2fea92f7b4000e333490",
+  "vehicle_or_physical_device_tested": false,
+  "limitations": [
+    "Gráfico ao vivo limitado às 600 amostras efetivamente retidas por canal",
+    "DTC na dock mostra códigos conhecidos, não uma varredura automática adicional",
+    "Sem teste em veículo físico",
+    "Downgrade direto do APK anterior pode ser bloqueado pelo Android; código anterior incluído no backup"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "host-filesystem-benchmark-not-phone-storage",
+  "visible_parameters": 8,
+  "all_parameters": 62,
+  "visible_append_mean_ms": 0.1023812,
+  "all_append_mean_ms": 0.32131018
+}

@@ -1,0 +1,507 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.13/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-6.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-5.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-4.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-3.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-2.xml
+Warning: Failed to connect to host: https://dl.google.com/android/repository/addons_list-1.xml
+Warning: Failed to download any source lists!
+Warning: IO exception while downloading manifest:
+Warning: IO exception while downloading manifest:
+java.net.UnknownHostException: dl.google.com
+java.net.UnknownHostException: dl.google.com
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:572)
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:327)
+	at java.base/java.net.Socket.connect(Socket.java:639)
+	at java.base/java.net.Socket.connect(Socket.java:639)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.SSLSocketImpl.connect(SSLSocketImpl.java:304)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:174)
+	at java.base/sun.security.ssl.BaseSSLSocketImpl.connect(BaseSSLSocketImpl.java:174)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:533)
+	at java.base/sun.net.NetworkClient.doConnect(NetworkClient.java:183)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:638)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:266)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:533)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:380)
+	at java.base/sun.net.www.http.HttpClient.openServer(HttpClient.java:638)
+	at java.base/sun.net.www.protocol.https.HttpsClient.<init>(HttpsClient.java:266)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193)
+	at java.base/sun.net.www.protocol.https.HttpsClient.New(HttpsClient.java:380)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.getNewHttpClient(AbstractDelegateHttpsURLConnection.java:193)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1305)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179)
+	at java.base/sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1146)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:142)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openUrl(DownloadCache.java:254)
+	at java.base/sun.net.www.protocol.https.AbstractDelegateHttpsURLConnection.connect(AbstractDelegateHttpsURLConnection.java:179)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.downloadAndCache(DownloadCache.java:631)
+	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.connect(HttpsURLConnectionImpl.java:142)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openUrl(DownloadCache.java:254)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openCachedUrl(DownloadCache.java:554)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.downloadAndCache(DownloadCache.java:631)
+	at com.android.sdklib.repository.legacy.LegacyDownloader.downloadAndStream(LegacyDownloader.java:82)
+	at com.android.sdklib.repository.legacy.remote.internal.DownloadCache.openCachedUrl(DownloadCache.java:554)
+	at com.android.repository.impl.downloader.LocalFileAwareDownloader.downloadAndStream(LocalFileAwareDownloader.java:51)
+	at com.android.sdklib.repository.legacy.LegacyDownloader.downloadAndStream(LegacyDownloader.java:82)
+	at com.android.repository.impl.manager.RemoteRepoLoaderImpl.lambda$fetchPackages$0(RemoteRepoLoaderImpl.java:140)
+	at com.android.repository.impl.downloader.LocalFileAwareDownloader.downloadAndStream(LocalFileAwareDownloader.java:51)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at com.android.repository.impl.manager.RemoteRepoLoaderImpl.lambda$fetchPackages$0(RemoteRepoLoaderImpl.java:140)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+Warning: Still waiting for package manifests to be fetched remotely.
+> Task :app:buildKotlinToolingMetadata UP-TO-DATE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :haze:preBuild UP-TO-DATE
+> Task :haze:preReleaseBuild UP-TO-DATE
+> Task :haze:writeReleaseAarMetadata UP-TO-DATE
+> Task :haze-blur:preBuild UP-TO-DATE
+> Task :haze-blur:preReleaseBuild UP-TO-DATE
+> Task :haze-blur:writeReleaseAarMetadata UP-TO-DATE
+> Task :haze-glass:preBuild UP-TO-DATE
+> Task :haze-glass:preReleaseBuild UP-TO-DATE
+> Task :haze-glass:writeReleaseAarMetadata UP-TO-DATE
+> Task :haze-glass-material3:preBuild UP-TO-DATE
+> Task :haze-glass-material3:preReleaseBuild UP-TO-DATE
+> Task :haze-glass-material3:writeReleaseAarMetadata UP-TO-DATE
+> Task :haze-utils:preBuild UP-TO-DATE
+> Task :haze-utils:preReleaseBuild UP-TO-DATE
+> Task :haze-utils:writeReleaseAarMetadata UP-TO-DATE
+> Task :vitro:preBuild UP-TO-DATE
+> Task :vitro:preReleaseBuild UP-TO-DATE
+> Task :vitro:writeReleaseAarMetadata UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :haze:generateReleaseResValues UP-TO-DATE
+> Task :haze:generateReleaseResources UP-TO-DATE
+> Task :haze:packageReleaseResources UP-TO-DATE
+> Task :haze-blur:generateReleaseResValues UP-TO-DATE
+> Task :haze-blur:generateReleaseResources UP-TO-DATE
+> Task :haze-blur:packageReleaseResources UP-TO-DATE
+> Task :haze-glass:generateReleaseResValues UP-TO-DATE
+> Task :haze-glass:generateReleaseResources UP-TO-DATE
+> Task :haze-glass:packageReleaseResources UP-TO-DATE
+> Task :haze-glass-material3:generateReleaseResValues UP-TO-DATE
+> Task :haze-glass-material3:generateReleaseResources UP-TO-DATE
+> Task :haze-glass-material3:packageReleaseResources UP-TO-DATE
+> Task :haze-utils:generateReleaseResValues UP-TO-DATE
+> Task :haze-utils:generateReleaseResources UP-TO-DATE
+> Task :haze-utils:packageReleaseResources UP-TO-DATE
+> Task :vitro:generateReleaseResValues UP-TO-DATE
+> Task :vitro:generateReleaseResources UP-TO-DATE
+> Task :vitro:packageReleaseResources UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:packageReleaseResources UP-TO-DATE
+> Task :app:parseReleaseLocalResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :haze:extractDeepLinksRelease UP-TO-DATE
+> Task :haze:processReleaseManifest UP-TO-DATE
+> Task :haze-blur:extractDeepLinksRelease UP-TO-DATE
+> Task :haze-blur:processReleaseManifest UP-TO-DATE
+> Task :haze-glass:extractDeepLinksRelease UP-TO-DATE
+> Task :haze-glass:processReleaseManifest UP-TO-DATE
+> Task :haze-glass-material3:extractDeepLinksRelease UP-TO-DATE
+> Task :haze-glass-material3:processReleaseManifest UP-TO-DATE
+> Task :haze-utils:extractDeepLinksRelease UP-TO-DATE
+> Task :haze-utils:processReleaseManifest UP-TO-DATE
+> Task :vitro:extractDeepLinksRelease UP-TO-DATE
+> Task :vitro:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :haze:compileReleaseLibraryResources UP-TO-DATE
+> Task :haze:parseReleaseLocalResources UP-TO-DATE
+> Task :haze:generateReleaseRFile UP-TO-DATE
+> Task :haze-blur:compileReleaseLibraryResources UP-TO-DATE
+> Task :haze-blur:parseReleaseLocalResources UP-TO-DATE
+> Task :haze-blur:generateReleaseRFile UP-TO-DATE
+> Task :haze-glass:compileReleaseLibraryResources UP-TO-DATE
+> Task :haze-glass:parseReleaseLocalResources UP-TO-DATE
+> Task :haze-glass:generateReleaseRFile UP-TO-DATE
+> Task :haze-glass-material3:compileReleaseLibraryResources UP-TO-DATE
+> Task :haze-glass-material3:parseReleaseLocalResources UP-TO-DATE
+> Task :haze-glass-material3:generateReleaseRFile UP-TO-DATE
+> Task :haze-utils:compileReleaseLibraryResources UP-TO-DATE
+> Task :haze-utils:parseReleaseLocalResources UP-TO-DATE
+> Task :haze-utils:generateReleaseRFile UP-TO-DATE
+> Task :vitro:compileReleaseLibraryResources UP-TO-DATE
+> Task :vitro:parseReleaseLocalResources UP-TO-DATE
+> Task :vitro:generateReleaseRFile UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :haze:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :haze-utils:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :haze-utils:compileReleaseKotlinAndroid UP-TO-DATE
+> Task :haze-utils:javaPreCompileRelease UP-TO-DATE
+> Task :haze-utils:compileReleaseJavaWithJavac NO-SOURCE
+> Task :haze-utils:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :haze:compileReleaseKotlinAndroid UP-TO-DATE
+> Task :haze:javaPreCompileRelease UP-TO-DATE
+> Task :haze:compileReleaseJavaWithJavac NO-SOURCE
+> Task :haze:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :haze-blur:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :haze-blur:compileReleaseKotlinAndroid UP-TO-DATE
+> Task :haze-blur:javaPreCompileRelease UP-TO-DATE
+> Task :haze-blur:compileReleaseJavaWithJavac NO-SOURCE
+> Task :haze-blur:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :haze-glass:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :haze-glass:compileReleaseKotlinAndroid UP-TO-DATE
+> Task :haze-glass:javaPreCompileRelease UP-TO-DATE
+> Task :haze-glass:compileReleaseJavaWithJavac NO-SOURCE
+> Task :haze-glass:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :haze-glass-material3:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :haze-glass-material3:compileReleaseKotlinAndroid UP-TO-DATE
+> Task :haze-glass-material3:javaPreCompileRelease UP-TO-DATE
+> Task :haze-glass-material3:compileReleaseJavaWithJavac NO-SOURCE
+> Task :haze-glass-material3:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :vitro:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :vitro:compileReleaseKotlin UP-TO-DATE
+> Task :vitro:javaPreCompileRelease UP-TO-DATE
+> Task :vitro:compileReleaseJavaWithJavac NO-SOURCE
+> Task :vitro:bundleLibCompileToJarRelease UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:preReleaseUnitTestBuild UP-TO-DATE
+> Task :app:javaPreCompileReleaseUnitTest UP-TO-DATE
+> Task :app:mergeReleaseShaders UP-TO-DATE
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:generateReleaseAssets UP-TO-DATE
+> Task :haze:mergeReleaseShaders UP-TO-DATE
+> Task :haze:compileReleaseShaders NO-SOURCE
+> Task :haze:generateReleaseAssets UP-TO-DATE
+> Task :haze:releaseAssetsCopyForAGP NO-SOURCE
+> Task :haze:mergeReleaseAssets UP-TO-DATE
+> Task :haze-blur:mergeReleaseShaders UP-TO-DATE
+> Task :haze-blur:compileReleaseShaders NO-SOURCE
+> Task :haze-blur:generateReleaseAssets UP-TO-DATE
+> Task :haze-blur:releaseAssetsCopyForAGP NO-SOURCE
+> Task :haze-blur:mergeReleaseAssets UP-TO-DATE
+> Task :haze-glass:mergeReleaseShaders UP-TO-DATE
+> Task :haze-glass:compileReleaseShaders NO-SOURCE
+> Task :haze-glass:generateReleaseAssets UP-TO-DATE
+> Task :haze-glass:releaseAssetsCopyForAGP NO-SOURCE
+> Task :haze-glass:mergeReleaseAssets UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseShaders UP-TO-DATE
+> Task :haze-glass-material3:compileReleaseShaders NO-SOURCE
+> Task :haze-glass-material3:generateReleaseAssets UP-TO-DATE
+> Task :haze-glass-material3:releaseAssetsCopyForAGP NO-SOURCE
+> Task :haze-glass-material3:mergeReleaseAssets UP-TO-DATE
+> Task :haze-utils:mergeReleaseShaders UP-TO-DATE
+> Task :haze-utils:compileReleaseShaders NO-SOURCE
+> Task :haze-utils:generateReleaseAssets UP-TO-DATE
+> Task :haze-utils:releaseAssetsCopyForAGP NO-SOURCE
+> Task :haze-utils:mergeReleaseAssets UP-TO-DATE
+> Task :vitro:mergeReleaseShaders UP-TO-DATE
+> Task :vitro:compileReleaseShaders NO-SOURCE
+> Task :vitro:generateReleaseAssets UP-TO-DATE
+> Task :vitro:mergeReleaseAssets UP-TO-DATE
+> Task :app:mergeReleaseAssets UP-TO-DATE
+> Task :app:packageReleaseUnitTestForUnitTest UP-TO-DATE
+> Task :app:generateReleaseUnitTestConfig UP-TO-DATE
+> Task :haze:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :haze:processReleaseJavaRes UP-TO-DATE
+> Task :haze-blur:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :haze-blur:processReleaseJavaRes UP-TO-DATE
+> Task :haze-glass:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :haze-glass:processReleaseJavaRes UP-TO-DATE
+> Task :haze-glass-material3:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :haze-glass-material3:processReleaseJavaRes UP-TO-DATE
+> Task :haze-utils:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :haze-utils:processReleaseJavaRes UP-TO-DATE
+> Task :vitro:bundleLibRuntimeToJarRelease UP-TO-DATE
+> Task :vitro:processReleaseJavaRes UP-TO-DATE
+> Task :app:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze:mergeReleaseNativeLibs NO-SOURCE
+> Task :haze:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :haze-blur:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze-blur:mergeReleaseNativeLibs NO-SOURCE
+> Task :haze-blur:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :haze-glass:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze-glass:mergeReleaseNativeLibs NO-SOURCE
+> Task :haze-glass:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseNativeLibs NO-SOURCE
+> Task :haze-glass-material3:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :haze-utils:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :haze-utils:mergeReleaseNativeLibs NO-SOURCE
+> Task :haze-utils:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :vitro:mergeReleaseJniLibFolders UP-TO-DATE
+> Task :vitro:mergeReleaseNativeLibs NO-SOURCE
+> Task :vitro:copyReleaseJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeReleaseNativeLibs UP-TO-DATE
+> Task :app:stripReleaseDebugSymbols UP-TO-DATE
+> Task :app:extractReleaseNativeSymbolTables UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkReleaseDuplicateClasses UP-TO-DATE
+> Task :app:desugarReleaseFileDependencies UP-TO-DATE
+> Task :app:mergeReleaseStartupProfile UP-TO-DATE
+> Task :app:mergeExtDexRelease UP-TO-DATE
+> Task :haze:prepareReleaseArtProfile UP-TO-DATE
+> Task :haze-blur:prepareReleaseArtProfile UP-TO-DATE
+> Task :haze-glass:prepareReleaseArtProfile UP-TO-DATE
+> Task :haze-glass-material3:prepareReleaseArtProfile UP-TO-DATE
+> Task :haze-utils:prepareReleaseArtProfile UP-TO-DATE
+> Task :vitro:prepareReleaseArtProfile UP-TO-DATE
+> Task :app:mergeReleaseArtProfile UP-TO-DATE
+> Task :app:compressReleaseAssets UP-TO-DATE
+> Task :app:extractReleaseVersionControlInfo UP-TO-DATE
+> Task :app:extractProguardFiles UP-TO-DATE
+> Task :haze:createFullJarRelease UP-TO-DATE
+> Task :haze:extractProguardFiles UP-TO-DATE
+> Task :haze-utils:createFullJarRelease UP-TO-DATE
+> Task :haze-utils:extractProguardFiles UP-TO-DATE
+> Task :haze-utils:generateReleaseLintModel UP-TO-DATE
+> Task :haze-utils:prepareLintJarForPublish UP-TO-DATE
+> Task :haze:generateReleaseLintModel UP-TO-DATE
+> Task :haze:prepareLintJarForPublish UP-TO-DATE
+> Task :haze-blur:createFullJarRelease UP-TO-DATE
+> Task :haze-blur:extractProguardFiles UP-TO-DATE
+> Task :haze-blur:generateReleaseLintModel UP-TO-DATE
+> Task :haze-blur:prepareLintJarForPublish UP-TO-DATE
+> Task :haze-glass:createFullJarRelease UP-TO-DATE
+> Task :haze-glass:extractProguardFiles UP-TO-DATE
+> Task :haze-glass:generateReleaseLintModel UP-TO-DATE
+> Task :haze-glass:prepareLintJarForPublish UP-TO-DATE
+> Task :haze-glass-material3:createFullJarRelease UP-TO-DATE
+> Task :haze-glass-material3:extractProguardFiles UP-TO-DATE
+> Task :haze-glass-material3:generateReleaseLintModel UP-TO-DATE
+> Task :haze-glass-material3:prepareLintJarForPublish UP-TO-DATE
+> Task :vitro:createFullJarRelease UP-TO-DATE
+> Task :vitro:extractProguardFiles UP-TO-DATE
+> Task :vitro:generateReleaseLintModel UP-TO-DATE
+> Task :vitro:prepareLintJarForPublish UP-TO-DATE
+> Task :vitro:stripReleaseDebugSymbols NO-SOURCE
+> Task :vitro:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :vitro:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :vitro:extractReleaseAnnotations UP-TO-DATE
+> Task :vitro:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :vitro:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :vitro:mergeReleaseJavaResource UP-TO-DATE
+> Task :vitro:syncReleaseLibJars UP-TO-DATE
+> Task :vitro:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze-glass-material3:stripReleaseDebugSymbols NO-SOURCE
+> Task :haze-glass-material3:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :haze-glass-material3:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :haze-glass-material3:extractReleaseAnnotations UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :haze-glass-material3:mergeReleaseJavaResource UP-TO-DATE
+> Task :haze-glass-material3:syncReleaseLibJars UP-TO-DATE
+> Task :haze-glass-material3:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze-blur:stripReleaseDebugSymbols NO-SOURCE
+> Task :haze-blur:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :haze-blur:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :haze-blur:extractReleaseAnnotations UP-TO-DATE
+> Task :haze-blur:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :haze-blur:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :haze-blur:mergeReleaseJavaResource UP-TO-DATE
+> Task :haze-blur:syncReleaseLibJars UP-TO-DATE
+> Task :haze-blur:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze-glass:stripReleaseDebugSymbols NO-SOURCE
+> Task :haze-glass:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :haze-glass:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :haze-glass:extractReleaseAnnotations UP-TO-DATE
+> Task :haze-glass:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :haze-glass:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :haze-glass:mergeReleaseJavaResource UP-TO-DATE
+> Task :haze-glass:syncReleaseLibJars UP-TO-DATE
+> Task :haze-glass:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze:stripReleaseDebugSymbols NO-SOURCE
+> Task :haze:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :haze:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :haze:extractReleaseAnnotations UP-TO-DATE
+> Task :haze:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :haze:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :haze:mergeReleaseJavaResource UP-TO-DATE
+> Task :haze:syncReleaseLibJars UP-TO-DATE
+> Task :haze:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze-utils:stripReleaseDebugSymbols NO-SOURCE
+> Task :haze-utils:copyReleaseJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :haze-utils:extractDeepLinksForAarRelease UP-TO-DATE
+> Task :haze-utils:extractReleaseAnnotations UP-TO-DATE
+> Task :haze-utils:mergeReleaseGeneratedProguardFiles UP-TO-DATE
+> Task :haze-utils:mergeReleaseConsumerProguardFiles UP-TO-DATE
+> Task :haze-utils:mergeReleaseJavaResource UP-TO-DATE
+> Task :haze-utils:syncReleaseLibJars UP-TO-DATE
+> Task :haze-utils:bundleReleaseLocalLintAar UP-TO-DATE
+> Task :haze-utils:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :haze:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze-blur:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :haze-blur:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze-glass:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :haze-glass:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze-glass-material3:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :haze-glass-material3:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze-utils:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :vitro:lintVitalAnalyzeRelease UP-TO-DATE
+> Task :vitro:writeReleaseLintModelMetadata UP-TO-DATE
+> Task :haze:generateReleaseLintVitalModel UP-TO-DATE
+> Task :haze-blur:generateReleaseLintVitalModel UP-TO-DATE
+> Task :haze-glass:generateReleaseLintVitalModel UP-TO-DATE
+> Task :haze-glass-material3:generateReleaseLintVitalModel UP-TO-DATE
+> Task :haze-utils:generateReleaseLintVitalModel UP-TO-DATE
+> Task :vitro:generateReleaseLintVitalModel UP-TO-DATE
+> Task :app:optimizeReleaseResources UP-TO-DATE
+> Task :app:collectReleaseDependencies UP-TO-DATE
+> Task :app:sdkReleaseDependencyData UP-TO-DATE
+> Task :app:validateSigningRelease UP-TO-DATE
+> Task :app:writeReleaseAppMetadata UP-TO-DATE
+> Task :app:writeReleaseSigningConfigVersions UP-TO-DATE
+> Task :app:compileReleaseKotlin
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:58:127 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:58:152 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:78:64 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:78:87 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:80:21 'fun setActionStrip(p0: @NonNull() ActionStrip): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:86:161 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:86:193 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:115:51 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:115:67 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:115:129 'fun setActionStrip(p0: @NonNull() ActionStrip): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:116:41 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() GridTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:116:57 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() GridTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:116:119 'fun setActionStrip(p0: @NonNull() ActionStrip): @NonNull() GridTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:130:39 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:130:62 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:141:51 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() PaneTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:141:71 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() PaneTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:152:58 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:152:86 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:161:231 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:161:246 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:163:44 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:163:106 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:167:22 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:167:64 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() MessageTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:174:17 'fun setActionStrip(p0: @NonNull() ActionStrip): @NonNull() ListTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:190:51 'fun setTitle(p0: @NonNull() CharSequence): @NonNull() PaneTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/car/CarScreens.kt:190:91 'fun setHeaderAction(p0: @NonNull() Action): @NonNull() PaneTemplate.Builder' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/data/ElmClient.kt:64:35 'val allNetworks: Array<(out) Network!>' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/data/LauncherIconController.kt:27:292 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/ui/ExpressiveEnhancements.kt:78:53 'fun rememberPlainTooltipPositionProvider(spacingBetweenTooltipAndAnchor: Dp = ...): PopupPositionProvider' is deprecated. Deprecated in favor of rememberTooltipPositionProvider API.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/ui/FrenchDiagTheme.kt:59:50 'var isStatusBarContrastEnforced: Boolean' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/ui/GForceMeter.kt:56:102 'val defaultDisplay: Display!' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/main/java/br/com/frenchdiag/ui/ImmersiveWindow.kt:20:52 'var isStatusBarContrastEnforced: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:processReleaseJavaRes UP-TO-DATE
+> Task :app:bundleReleaseClassesToRuntimeJar
+> Task :app:bundleReleaseClassesToCompileJar
+> Task :app:dexBuilderRelease
+> Task :app:mergeReleaseGlobalSynthetics UP-TO-DATE
+> Task :app:generateReleaseLintVitalReportModel
+> Task :app:mergeReleaseJavaResource UP-TO-DATE
+> Task :app:mergeDexRelease
+> Task :app:compileReleaseArtProfile
+> Task :app:compileReleaseUnitTestKotlin
+> Task :app:lintVitalAnalyzeRelease
+
+> Task :app:compileReleaseUnitTestKotlin
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/car/CarIntegrationTest.kt:60:30 'val actionStrip: @Nullable() ActionStrip?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/car/CarIntegrationTest.kt:64:27 'val title: @Nullable() CarText?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/car/CarIntegrationTest.kt:124:43 'val headerAction: @Nullable() Action?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/car/CarIntegrationTest.kt:125:29 'val actionStrip: @Nullable() ActionStrip?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/LauncherIconTest.kt:19:109 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/LauncherIconTest.kt:30:109 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/LauncherIconTest.kt:57:109 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/LauncherIconTest.kt:70:262 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/MinimalIconTest.kt:21:145 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/data/MinimalIconTest.kt:22:141 'static field GET_DISABLED_COMPONENTS: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/AppVisualStyleTest.kt:28:355 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/Appearance332Test.kt:28:366 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/AppearanceCrashTest.kt:16:366 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/AppearanceCrashTest.kt:43:330 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ContextualHapticsTest.kt:16:82 'static field VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ContextualHapticsTest.kt:18:62 'static field HAPTIC_FEEDBACK_ENABLED: String' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ContextualHapticsTest.kt:20:62 'static field HAPTIC_FEEDBACK_ENABLED: String' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ContextualHapticsTest.kt:25:82 'static field VIBRATOR_SERVICE: String' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ContextualHapticsTest.kt:27:62 'static field HAPTIC_FEEDBACK_ENABLED: String' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/CustomMetersTest.kt:28:72 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/DockAlertUiTest.kt:25:277 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/Expressive340Test.kt:26:99 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/FreeMeterCanvasTest.kt:86:354 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/GameMeters342Test.kt:63:65 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/GaugeLatencyReferenceTest.kt:32:114 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/HyperOsEffectsTest.kt:32:103 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/HyperOsHazeThemeTest.kt:60:79 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/HyperOsPanelRenderTest.kt:31:346 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/HyperOsSettingsTest.kt:25:339 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/Icon315Test.kt:25:214 'when' is exhaustive so 'else' is redundant here.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/InterfaceTest.kt:194:32 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/InterfaceTest.kt:196:26 'fun <T : Parcelable!> getParcelableExtra(p0: String!): T?' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/Settings329Test.kt:19:369 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/ShiftCameraUiTest.kt:24:285 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/StartupShiftTest.kt:26:69 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:21:102 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:21:130 'static field SYSTEM_UI_FLAG_IMMERSIVE_STICKY: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:22:21 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:22:55 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:22:103 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:22:132 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:22:166 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:23:69 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:23:98 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:23:132 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:24:130 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:24:159 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:24:193 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:24:232 'static field SYSTEM_UI_FLAG_IMMERSIVE_STICKY: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:26:57 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:26:91 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:26:139 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:26:168 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:26:202 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:37:113 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:37:141 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:38:111 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:38:139 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:46:19 'static field SYSTEM_UI_FLAG_FULLSCREEN: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:46:53 'static field SYSTEM_UI_FLAG_HIDE_NAVIGATION: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:47:35 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:48:26 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:48:54 'static field SYSTEM_UI_FLAG_IMMERSIVE_STICKY: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/SystemBarsToggleTest.kt:49:72 'var systemUiVisibility: Int' is deprecated. Deprecated in Java.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/TelemetryPages334Test.kt:23:366 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/UnifiedAdvanceUiTest.kt:49:290 Only safe (?.) or non-null asserted (!!.) calls are allowed on a nullable receiver of type 'File?'.
+w: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/app/src/test/java/br/com/frenchdiag/ui/Visual335Test.kt:46:23 'var isStatusBarContrastEnforced: Boolean' is deprecated. Deprecated in Java.
+
+> Task :app:compileReleaseUnitTestJavaWithJavac NO-SOURCE
+> Task :app:processReleaseUnitTestJavaRes UP-TO-DATE
+--- Failed to create image decoder with message 'unimplemented'
+> Task :app:testReleaseUnitTest
+> Task :app:lintVitalReportRelease UP-TO-DATE
+> Task :app:lintVitalRelease
+> Task :app:packageRelease
+> Task :app:createReleaseApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleRelease
+
+[Incubating] Problems report is available at: file:///workspace/scratch/98af65c97a52/current_source/FrenchDiag/build/reports/problems/problems-report.html
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD SUCCESSFUL in 2m 2s
+262 actionable tasks: 12 executed, 250 up-to-date

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.WorkshopDescriptionsTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:46.009Z" hostname="062dd28c4224" time="0.256">
+  <properties/>
+  <testcase name="descriptionsUseSelectedCatalogAndUnknownCodesRemainUnchanged" classname="br.com.frenchdiag.data.WorkshopDescriptionsTest" time="0.084"/>
+  <testcase name="savedDescriptionsSurviveCatalogChangesAndLegacyCapturesCanBeEnriched" classname="br.com.frenchdiag.data.WorkshopDescriptionsTest" time="0.095"/>
+  <testcase name="beforeAndAfterKeepTheirOwnDescriptionsIncludingCodesNoLongerReturned" classname="br.com.frenchdiag.data.WorkshopDescriptionsTest" time="0.075"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.TpmsTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:46.005Z" hostname="062dd28c4224" time="0.003">
+  <properties/>
+  <testcase name="pressureUsesTheSupplied255And69RatherThan256" classname="br.com.frenchdiag.data.TpmsTest" time="0.001"/>
+  <testcase name="malformedWrongDidNegativeAndUnavailableRepliesNeverInventZero" classname="br.com.frenchdiag.data.TpmsTest" time="0.0"/>
+  <testcase name="multipleRespondersAreRejectedRatherThanChoosingOne" classname="br.com.frenchdiag.data.TpmsTest" time="0.001"/>
+  <testcase name="temperaturesAllowBelowZeroAndNormalizeCelsius" classname="br.com.frenchdiag.data.TpmsTest" time="0.0"/>
+  <testcase name="allEightCsvDefinitionsHaveExactDidsAndUnits" classname="br.com.frenchdiag.data.TpmsTest" time="0.0"/>
+  <testcase name="displayLimitsDoNotClampOrFabricateThePhysicalReading" classname="br.com.frenchdiag.data.TpmsTest" time="0.0"/>
+  <testcase name="canHeaderAndPaddingAreRemovedAndReceiveIdIsObserved" classname="br.com.frenchdiag.data.TpmsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

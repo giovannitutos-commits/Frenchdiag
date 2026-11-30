@@ -1,0 +1,6 @@
+FrenchDiag principal 3.2.24 / código 114
+Build release e assinatura aprovados.
+7 testes selecionados aprovados, zero falhas/erros/ignorados.
+Testes da navegação, tela estreita, ausência de substituição de atalhos removidos e do botão Mais, edição/ordem/seleção na prévia, isolamento da gravação, preferências antigas e persistência.
+Edição licenciada separada preservada sem alterações.
+Sem teste em aparelho físico.

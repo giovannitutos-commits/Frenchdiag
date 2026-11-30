@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.MetersTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:15.616Z" hostname="062dd28c4224" time="0.001">
+  <properties/>
+  <testcase name="badRangesColorsAndUnorderedBandsAreRejected" classname="br.com.frenchdiag.data.MetersTest" time="0.0"/>
+  <testcase name="codecKeepsIndependentParametersNegativeAndFractionalColorBands" classname="br.com.frenchdiag.data.MetersTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

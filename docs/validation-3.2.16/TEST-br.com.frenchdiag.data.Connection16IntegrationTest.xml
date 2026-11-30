@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.Connection16IntegrationTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:04.447Z" hostname="062dd28c4224" time="30.372">
+  <properties/>
+  <testcase name="ignitionCyclesRecoverEvenWhileAdapterKeepsAnsweringPrompts" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="18.301"/>
+  <testcase name="truncatedFastResponsesAreRetriedNormallyAndNeverPublishedAsZero" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="0.264"/>
+  <testcase name="socketLossReconnectsInBackgroundAndManualStopPreventsNewAttempts" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="10.016"/>
+  <testcase name="applyingALayoutDuringLiveReadsPreservesTheSocketAndTransportSettings" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="0.419"/>
+  <testcase name="med1742ExtendedLocalIdsUseTheLearnedMultiframeCount" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="0.394"/>
+  <testcase name="learnedFastRequestsReallyReachTheSocketWithoutChangingWriteCommands" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="0.413"/>
+  <testcase name="rejectedFastCommandsFallBackOnceAndReadingsContinue" classname="br.com.frenchdiag.data.Connection16IntegrationTest" time="0.565"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

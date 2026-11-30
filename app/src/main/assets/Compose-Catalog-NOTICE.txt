@@ -1,0 +1,7 @@
+UI reference: user-provided Compose-Material-3-Expressive-Catalog-main.zip,
+standalone catalog maintained by emertozd from AndroidX Material3 samples.
+Relevant examples: ChipSamples, IconButtonSamples, ListSamples, SliderSamples,
+FloatingToolbarSamples, ScrollbarSamples, ThemeSamples and RippleSamples.
+Original AndroidX sample files bear Android Open Source Project Apache-2.0 notices.
+FrenchDiag uses its own compatible components and application state/actions;
+it does not bundle the standalone catalog app or require its alpha dependencies.

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.OperationPreconditionsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:16.109Z" hostname="062dd28c4224" time="0.002">
+  <properties/>
+  <testcase name="runningEngineAndMovingVehicleRemainBlockedEvenWhenTheOtherReadingIsUnavailable" classname="br.com.frenchdiag.data.OperationPreconditionsTest" time="0.001"/>
+  <testcase name="confirmedClearMayDeferUnavailableReadingsToTheEcu" classname="br.com.frenchdiag.data.OperationPreconditionsTest" time="0.0"/>
+  <testcase name="invalidMeasurementsAreUnavailableAndNeverAssumedToBeZero" classname="br.com.frenchdiag.data.OperationPreconditionsTest" time="0.001"/>
+  <testcase name="actuatorsStillRequireReadingsWhenTheProfileDeclaresThem" classname="br.com.frenchdiag.data.OperationPreconditionsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

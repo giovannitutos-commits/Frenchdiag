@@ -1,0 +1,38 @@
+{
+  "tests": [
+    {
+      "suite": "br.com.frenchdiag.data.PanelSizingLockTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.ui.Insights319UiTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.data.Insights319Test",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.data.DtcGuide318Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.widget.Widgets319Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "total": 23,
+  "apkGenerated": false,
+  "physicalLauncherTest": false,
+  "physicalVehicleTest": false
+}

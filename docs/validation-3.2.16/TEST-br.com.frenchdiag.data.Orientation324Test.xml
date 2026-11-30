@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.Orientation324Test" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:16.111Z" hostname="062dd28c4224" time="0.005">
+  <properties/>
+  <testcase name="visualsAndGlobalBackupRoundTripIndependently" classname="br.com.frenchdiag.data.Orientation324Test" time="0.003"/>
+  <testcase name="clusterBackgroundEditsAndRemovalStayInTheirOrientation" classname="br.com.frenchdiag.data.Orientation324Test" time="0.001"/>
+  <testcase name="pollingUsesActiveBoardOnly" classname="br.com.frenchdiag.data.Orientation324Test" time="0.0"/>
+  <testcase name="legacySeedsBothAndFirstSaveFreezesOtherOrientation" classname="br.com.frenchdiag.data.Orientation324Test" time="0.001"/>
+  <testcase name="panelImageAndGlassAreIndependentFromClusterAndKeepPreferences" classname="br.com.frenchdiag.data.Orientation324Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

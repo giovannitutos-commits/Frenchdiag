@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.LayoutFilesTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:04.968Z" hostname="062dd28c4224" time="1.082">
+  <properties/>
+  <testcase name="originalPsaFormatsRoundTrip" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.12"/>
+  <testcase name="oldCircularButtonsAreDisabledAndDockOpacitySurvivesImport" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.086"/>
+  <testcase name="lockAndIndividualWidthSurviveExportAndImport" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.076"/>
+  <testcase name="hugeAndBinaryFilesAreRejected" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.153"/>
+  <testcase name="importingUsesOneProfileAndDoesNotChangeConnectionSettings" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.104"/>
+  <testcase name="fileRoundTripPreservesBothOrientationsAndIndividualPresentation" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.081"/>
+  <testcase name="migratingAnOldLayoutDoesNotAcceptInvalidColumnCounts" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.075"/>
+  <testcase name="oldHyperosAndGlassLayoutsImportAsExpressive" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.081"/>
+  <testcase name="invalidFilesCannotSilentlyBecomeDefaultLayouts" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.084"/>
+  <testcase name="carFavoritesRoundTripAndOldBackupsRemainCompatible" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.078"/>
+  <testcase name="backupExcludesConnectionAndCustomSoundLocations" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.071"/>
+  <testcase name="oldLayoutsStillLoadAndTheirIndividualSizesAreProtected" classname="br.com.frenchdiag.data.LayoutFilesTest" time="0.071"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

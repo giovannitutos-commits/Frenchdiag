@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.RecordingScope354Test" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:44.058Z" hostname="062dd28c4224" time="0.745">
+  <properties/>
+  <testcase name="csvWriteBenchmarkComparesVisibleAndCompleteFrames" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.124"/>
+  <testcase name="allScopeWorksWithGaugesAndDoesNotReactivateHiddenUiOrFlattenPriority" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.074"/>
+  <testcase name="recordingPreferenceSurvivesModelRecreationAndDefaultsOff" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.085"/>
+  <testcase name="failedHiddenCommandsBackOffAndStopCompetingWithVisibleReads" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.089"/>
+  <testcase name="allRowsIncludeHiddenMissingAndOldSamplesWithoutForgingFreshValues" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.098"/>
+  <testcase name="sharedCanBlocksNeedNoExtraRequestsAndSimulationQuantifiesLatency" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.116"/>
+  <testcase name="balancedQueueCoversAllTelemetryButKeepsThreeForegroundSlots" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.075"/>
+  <testcase name="csvKeepsOriginalTimestampAndDistinguishesMissingFromStale" classname="br.com.frenchdiag.data.RecordingScope354Test" time="0.084"/>
+  <system-out><![CDATA[{"kind":"host-filesystem-benchmark-not-phone-storage","visible_parameters":8,"all_parameters":62,"visible_append_mean_ms":0.06367948,"all_append_mean_ms":0.41276702}
+{"kind":"serial-transport-simulation-not-vehicle-measurement","foreground_cost_ms":50,"baseline_mean_gap_ms":50,"equal_cost_all_mean_gap_ms":66.65555185061687,"equal_cost_all_max_gap_ms":100,"slow_hidden_cost_ms":200,"slow_hidden_all_mean_gap_ms":116.6222074024675,"slow_hidden_all_max_gap_ms":250,"profile_parameters":62,"profile_command_groups":8}
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

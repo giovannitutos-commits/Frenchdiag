@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.AutoConnectionIntegrationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:42:15.843Z" hostname="062dd28c4224" time="3.595">
+  <properties/>
+  <testcase name="successfulWifiIsRememberedAndReconnectsOnceWhenAppOpens" classname="br.com.frenchdiag.data.AutoConnectionIntegrationTest" time="3.319"/>
+  <testcase name="missingBluetoothPermissionDoesNotPromptOrConnectAndPreferencePersists" classname="br.com.frenchdiag.data.AutoConnectionIntegrationTest" time="0.276"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

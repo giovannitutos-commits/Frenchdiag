@@ -1,0 +1,9 @@
+Name,ShortName,ModeAndPID,Equation,Min Value,Max Value,Units,Header,startDiagnostic,stopDiagnostic,scale,minimumRefreshDelayMillis
+P_FLpressure,Pres. D.E.,0x22D610,(A*255+B)*(1/69),0,50,psi,6AF,,,1,0
+P_FRpressure,Pres. D.D.,0x22D60F,(A*255+B)*(1/69),0,50,psi,6AF,,,1,0
+P_RLpressure,Pres. T.E.,0x22D612,(A*255+B)*(1/69),0,50,psi,6AF,,,1,0
+P_RRpressure,Pres. T.D.,0x22D611,(A*255+B)*(1/69),0,50,psi,6AF,,,1,0
+P_FLtemperature,Temp. D.E.,0x22D60E,A*1-50,0,100,C,6AF,,,1,0
+P_FRtemperature,Temp. D.D.,0x22D60D,A*1-50,0,100,C,6AF,,,1,0
+P_RLtemperature,Temp. T.E.,0x22D60C,A*1-50,0,100,C,6AF,,,1,0
+P_RRtemperature,Temp. T.D.,0x22D60B,A*1-50,0,100,C,6AF,,,1,0

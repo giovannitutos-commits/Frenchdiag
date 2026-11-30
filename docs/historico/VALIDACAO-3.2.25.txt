@@ -1,0 +1,7 @@
+FrenchDiag principal 3.2.25 / br.com.frenchdiag / código 115
+Build release e assinatura aprovados.
+11 testes selecionados aprovados, zero falhas/erros/ignorados.
+Inclui medição da redução da largura da Expressive e Clássica com itens de largura constante; medição do centro da ColorOS e preservação dos dois controles separados; bloqueio da remoção/reordenação de Painel na ColorOS; navegação, prévia interativa, persistência e isolamento de gravação real.
+A prévia dos três estilos utiliza os mesmos componentes e destinos do app. Sem botão Mais ou substituições.
+Edição licenciada separada não alterada nesta entrega.
+Sem teste em aparelho físico: efeito Vitro, fluidez e uso real na multimídia devem ser conferidos pelo usuário.

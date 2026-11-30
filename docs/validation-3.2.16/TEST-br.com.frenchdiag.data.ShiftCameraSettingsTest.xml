@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.ShiftCameraSettingsTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:45.341Z" hostname="062dd28c4224" time="0.163">
+  <properties/>
+  <testcase name="oldLayoutsDefaultOffAndNewLayoutsKeepTheChoiceAndBothRpmPlacements" classname="br.com.frenchdiag.data.ShiftCameraSettingsTest" time="0.077"/>
+  <testcase name="preferenceSurvivesRestartAndLayoutImportAndCanBeDisabledAgain" classname="br.com.frenchdiag.data.ShiftCameraSettingsTest" time="0.086"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

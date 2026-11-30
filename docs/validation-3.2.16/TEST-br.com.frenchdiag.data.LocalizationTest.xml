@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.LocalizationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:40:38.968Z" hostname="062dd28c4224" time="0.516">
+  <properties/>
+  <testcase name="dynamicLabelsAndNestedValuesTranslateWithoutChangingIdentifiers" classname="br.com.frenchdiag.data.LocalizationTest" time="0.101"/>
+  <testcase name="allAvailableDtcDescriptionsHaveOfflinePortugueseAndEnglishEntries" classname="br.com.frenchdiag.data.LocalizationTest" time="0.173"/>
+  <testcase name="languageIsSelectedFromSystemAndUnsupportedLanguagesUseUsEnglish" classname="br.com.frenchdiag.data.LocalizationTest" time="0.096"/>
+  <testcase name="reportLanguageIsPinnedForTheWholeExportAndThenRestored" classname="br.com.frenchdiag.data.LocalizationTest" time="0.075"/>
+  <testcase name="portugueseElectricalFaultDescriptionsPreservePolarity" classname="br.com.frenchdiag.data.LocalizationTest" time="0.069"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

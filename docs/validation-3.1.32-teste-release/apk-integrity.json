@@ -1,0 +1,14 @@
+{
+  "apk": "app-release.apk",
+  "sha256": "5a0531ba70ddf85317e4308d2db41263aa807913b60e9370afec090edec61d1c",
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex"
+  ],
+  "unique_classes": 31438,
+  "duplicate_classes": 0,
+  "examples": {},
+  "passed": true
+}

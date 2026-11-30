@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.DiagnosticsTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:34.831Z" hostname="062dd28c4224" time="0.006">
+  <properties/>
+  <testcase name="alarmIsOneEventUntilRearmWithPeakDurationAndContext" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.003"/>
+  <testcase name="staleAndDisconnectCloseEventsAndLowAlarmTracksMinimum" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.0"/>
+  <testcase name="plotsDoNotDuplicateCachedSamplesOrBridgeInvalidDataAndLongGaps" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.002"/>
+  <testcase name="pressureConversionsAreReversibleAndUnknownUnitsUntouched" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.0"/>
+  <testcase name="shiftTriggersAtTheTargetAndExpiresAt1500ms" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.0"/>
+  <testcase name="ruleChangeClosesOldCycleAndResumeDoesNotInventDuration" classname="br.com.frenchdiag.data.DiagnosticsTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

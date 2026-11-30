@@ -1,0 +1,6 @@
+FrenchDiag 3.2.22 / pacote br.com.frenchdiag
+Build release e assinatura: aprovados.
+Testes selecionados: [('br.com.frenchdiag.ui.PhotosDock322Test', 3)]
+Principal sem classe de bloqueio de licença no DEX; edição licenciada com bloqueio e pacote próprio.
+A edição licenciada preserva o identificador lógico do produto para compatibilidade com o emissor existente; chaves, nonce e dados isolados por instalação.
+Não validado em aparelho físico: efeito Vitro, desempenho no carro e ativação real do Keystore.

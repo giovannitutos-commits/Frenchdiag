@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.MeterIcons338Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:15.364Z" hostname="062dd28c4224" time="0.233">
+  <properties/>
+  <testcase name="iconPresentationRoundTripsThroughCodecLayoutAndBackup" classname="br.com.frenchdiag.data.MeterIcons338Test" time="0.087"/>
+  <testcase name="invalidIconCoordinatesAreRejected" classname="br.com.frenchdiag.data.MeterIcons338Test" time="0.075"/>
+  <testcase name="legacyLayoutsWithoutIconFieldsStillLoadExistingDials" classname="br.com.frenchdiag.data.MeterIcons338Test" time="0.071"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.MotorVisibility334Test" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:15.733Z" hostname="062dd28c4224" time="0.0">
+  <properties/>
+  <testcase name="outgoingMotorConsumersAreExcludedWhilePanelRemains" classname="br.com.frenchdiag.data.MotorVisibility334Test" time="0.0"/>
+  <testcase name="graphsRequireBothMotorPageAndExpandedGraphs" classname="br.com.frenchdiag.data.MotorVisibility334Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

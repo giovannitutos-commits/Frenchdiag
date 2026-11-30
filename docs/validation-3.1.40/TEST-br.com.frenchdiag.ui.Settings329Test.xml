@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.ui.Settings329Test" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-15T14:03:14.613Z" hostname="4113846296d0" time="0.733">
+  <properties/>
+  <testcase name="fourCategoriesAndAdvancedDisclosureRemainNavigable" classname="br.com.frenchdiag.ui.Settings329Test" time="0.454"/>
+  <testcase name="consolidatedShiftEditorOffersSimulation" classname="br.com.frenchdiag.ui.Settings329Test" time="0.279"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

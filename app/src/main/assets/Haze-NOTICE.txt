@@ -1,0 +1,4 @@
+Haze 2.2.0-SNAPSHOT source provided by user; commit 27a0533273533013a52e0a736060f4da6d9f5eda.
+Copyright Christopher Banes and Haze contributors, Apache License 2.0.
+Android compatibility modifications documented in vendor/README.md.
+License included in the project vendor/LICENSE-Haze.

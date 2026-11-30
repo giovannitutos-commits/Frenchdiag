@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.AuditRoutineIntegrationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:34:56.443Z" hostname="062dd28c4224" time="37.306">
+  <properties/>
+  <testcase name="pollingContinuesBeyondThirtyRepliesAndAlwaysConfirmsStop" classname="br.com.frenchdiag.data.AuditRoutineIntegrationTest" time="31.594"/>
+  <testcase name="timedRoutineKeepsSessionAliveAndVerifiesEchoedStop" classname="br.com.frenchdiag.data.AuditRoutineIntegrationTest" time="3.197"/>
+  <testcase name="truncatedPositiveReplyCannotBecomeSuccessfulCompletion" classname="br.com.frenchdiag.data.AuditRoutineIntegrationTest" time="1.184"/>
+  <testcase name="missingStopConfirmationIsAnErrorEvenAfterEcuCompletion" classname="br.com.frenchdiag.data.AuditRoutineIntegrationTest" time="1.191"/>
+  <testcase name="partialStartAcknowledgementStillAttemptsAndConfirmsStop" classname="br.com.frenchdiag.data.AuditRoutineIntegrationTest" time="0.138"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

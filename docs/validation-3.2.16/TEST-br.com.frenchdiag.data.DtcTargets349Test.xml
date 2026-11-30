@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.DtcTargets349Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:42.203Z" hostname="062dd28c4224" time="0.003">
+  <properties/>
+  <testcase name="secondaryClearSendsOnlyOneTargetedServiceAndRequiresAcknowledgement" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.002"/>
+  <testcase name="onlyTheChosenCacheIsInvalidatedAfterClear" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.001"/>
+  <testcase name="clearingMainEcuRetainsOtherEcus" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.0"/>
+  <testcase name="missingModuleIsNotReportedAsHavingNoFaults" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.0"/>
+  <testcase name="unavailableRoutesAreRejectedBeforeCommands" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.0"/>
+  <testcase name="selectingSteeringNeverIncludesMotorOrGearboxResults" classname="br.com.frenchdiag.data.DtcTargets349Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

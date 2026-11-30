@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.DtcGuide318Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-25T18:54:43.318Z" hostname="9855c7b1e9a7" time="0.026">
+  <properties/>
+  <testcase name="manufacturerCodesRequireTheSpecificProfile" classname="br.com.frenchdiag.data.DtcGuide318Test" time="0.021"/>
+  <testcase name="cylinderAndPressureGuidanceKeepDistinctMeanings" classname="br.com.frenchdiag.data.DtcGuide318Test" time="0.003"/>
+  <testcase name="suffixAndCaseDoNotLoseEngineGuidance" classname="br.com.frenchdiag.data.DtcGuide318Test" time="0.0"/>
+  <testcase name="unknownCodesAndOtherModulesAreNeverGivenGuessedCauses" classname="br.com.frenchdiag.data.DtcGuide318Test" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

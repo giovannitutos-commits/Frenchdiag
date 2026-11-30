@@ -1,0 +1,65 @@
+{
+  "version": "3.2.6",
+  "versionCode": 96,
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.ui.MeterBoardImagesTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.Orientation324Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Board324UiTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.PanelGlass325Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Fixes326UiTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 18,
+  "same_signer_as_3_2_5": true,
+  "apk": {
+    "apk": "FrenchDiag-3.2.6.apk",
+    "sha256": "caa988b13397fb2a16f9bdc1e7eb016abb37c6a8562dd954d6c67314e0a31301",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 33053,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "vehicle_or_physical_device_tested": false,
+  "fps_measured": false,
+  "glass": "Static shared frosted bitmap, max 512 pixels per side, decoded and blurred off the UI thread; no per-tile runtime shader or backdrop capture",
+  "limitations": [
+    "No physical device or vehicle test",
+    "No measured FPS comparison",
+    "Previous 11 broader UI test failures remain documented in validation-principal-3.2.4.json; not rerun or claimed fixed"
+  ]
+}

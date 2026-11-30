@@ -1,0 +1,50 @@
+{
+  "tests": 31,
+  "failures": 0,
+  "errors": 0,
+  "suites": [
+    {
+      "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.data.LayoutFilesTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.data.LauncherIconTest",
+      "tests": "5",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.data.PersonalizationBackupTest",
+      "tests": "6",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.car.CarReleaseConfigurationTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Appearance332Test",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ],
+  "scope": "Selected live appearance, launcher migration, backdrop rendering, layouts/backups and release-configuration suites."
+}

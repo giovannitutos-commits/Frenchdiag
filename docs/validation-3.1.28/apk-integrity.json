@@ -1,0 +1,14 @@
+{
+  "apk": "FrenchDiag-3.1.28.apk",
+  "sha256": "e9fde542485d9522ebf47cc0a6cab473ff308088e797257d5ef7bd12dd76a25d",
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex"
+  ],
+  "unique_classes": 31354,
+  "duplicate_classes": 0,
+  "examples": {},
+  "passed": true
+}

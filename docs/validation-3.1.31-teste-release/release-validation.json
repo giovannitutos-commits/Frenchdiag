@@ -1,0 +1,9 @@
+{
+  "applicationId": "br.com.frenchdiag.teste",
+  "version": "3.1.31-teste-release",
+  "debuggable": false,
+  "testOnly": false,
+  "sameCertificateAs3_1_30": true,
+  "hostValidator": "ALLOW_ALL only for test package",
+  "minCarApiLevel": 2
+}

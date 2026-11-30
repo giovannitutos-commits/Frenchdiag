@@ -1,0 +1,86 @@
+[
+  {
+    "name": "br.com.frenchdiag.ui.Diagnostic335Test",
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.007"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.021"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Dock336Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.464"
+  },
+  {
+    "name": "br.com.frenchdiag.data.LayoutFilesTest",
+    "tests": "12",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.429"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.TelemetryPages334Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.654"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Visual335Test",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.024"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.StartupTheme336Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "22.323"
+  },
+  {
+    "name": "br.com.frenchdiag.car.CarReleaseConfigurationTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "2.129"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MotorVisibility334Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Locales334Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.316"
+  },
+  {
+    "name": "br.com.frenchdiag.data.GaugePollingTest",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.012"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Appearance332Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "3.777"
+  }
+]

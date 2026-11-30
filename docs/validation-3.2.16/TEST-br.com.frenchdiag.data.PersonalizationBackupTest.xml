@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.PersonalizationBackupTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:43.514Z" hostname="062dd28c4224" time="0.534">
+  <properties/>
+  <testcase name="duplicateProfilesUnknownVersionAndTruncatedDataAreRejected" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.079"/>
+  <testcase name="nestedInvalidLayoutCannotSilentlyRestoreDefaults" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.078"/>
+  <testcase name="oversizedAndInvalidUtf8FilesAreRejected" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.106"/>
+  <testcase name="allProfilesAndSportCustomizationRoundTrip" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.092"/>
+  <testcase name="restorePersistsAllProfilesAndKeepsConnection" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.092"/>
+  <testcase name="unsupportedProfileLeavesEveryLayoutAndPreferenceUntouched" classname="br.com.frenchdiag.data.PersonalizationBackupTest" time="0.087"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

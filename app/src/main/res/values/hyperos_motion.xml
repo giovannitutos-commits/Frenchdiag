@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><style name="HyperOsScreenMotion">
+    <item name="android:windowEnterAnimation">@anim/hyperos_screen_enter</item>
+    <item name="android:windowExitAnimation">@anim/hyperos_screen_exit</item>
+</style></resources>

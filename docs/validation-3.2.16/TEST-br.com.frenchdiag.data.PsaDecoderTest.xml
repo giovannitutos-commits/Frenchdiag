@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.PsaDecoderTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:44.049Z" hostname="062dd28c4224" time="0.001">
+  <properties/>
+  <testcase name="learningBitStatesAreNormalized" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <testcase name="dpfPressureAndTemperatureUseOriginalOffsets" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.001"/>
+  <testcase name="signedAndBitfieldTransforms" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <testcase name="sootByteSwapDoesNotBecomeHugeLoad" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <testcase name="unverifiedSoftwareAndTruncationRemainUnknown" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <testcase name="originalLengthPrefixAndDidMatchArePreserved" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <testcase name="udsAndKwpFaultsUseTwoByteCodeAndRetainStatus" classname="br.com.frenchdiag.data.PsaDecoderTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

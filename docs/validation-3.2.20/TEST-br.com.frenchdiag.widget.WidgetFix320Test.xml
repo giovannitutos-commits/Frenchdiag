@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.widget.WidgetFix320Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-25T20:23:13.427Z" hostname="38d5dcf858f2" time="1.443">
+  <properties/>
+  <testcase name="configurationCanPublishBeforeThereIsAnyInstalledWidget" classname="br.com.frenchdiag.widget.WidgetFix320Test" time="1.258"/>
+  <testcase name="connectedFirstWidgetCanListParametersWithoutAnyCachedSnapshot" classname="br.com.frenchdiag.widget.WidgetFix320Test" time="0.104"/>
+  <testcase name="offlineProfileCanUseTheCatalogAndNeverUsesAnotherProfilesCache" classname="br.com.frenchdiag.widget.WidgetFix320Test" time="0.081"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

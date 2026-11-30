@@ -1,0 +1,40 @@
+{
+  "version": "3.2.20",
+  "manifest": "package: name='br.com.frenchdiag' versionCode='110' versionName='3.2.20' platformBuildVersionName='15' platformBuildVersionCode='35' compileSdkVersion='35' compileSdkVersionCodename='15'",
+  "tests": [
+    {
+      "suite": "br.com.frenchdiag.ui.WidgetConfig320UiTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.ui.Insights319UiTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.widget.WidgetFix320Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.ui.Usability318Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.widget.Widgets319Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "total": 16,
+  "signatureVerified": true,
+  "physicalPhoneOrVehicleTest": false,
+  "apk_sha256": "20032bd57fd7f48b20585e06a1c28b4abd77e01cac797f84f7f1325d16d3bbc5"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "name": "br.com.frenchdiag.ui.MeterFrameTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.176"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MeterStyleTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.02"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.07"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MetersTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.001"
+  },
+  {
+    "name": "br.com.frenchdiag.data.LayoutFilesTest",
+    "tests": "12",
+    "failures": "0",
+    "errors": "0",
+    "time": "3.292"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Visual335Test",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.846"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.CustomMetersTest",
+    "tests": "7",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.847"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.DockGlass338Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.248"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.MeterIcons338UiTest",
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.648"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Locales334Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.325"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.AutomotiveIcons338Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.009"
+  },
+  {
+    "name": "br.com.frenchdiag.data.PersonalizationBackupTest",
+    "tests": "6",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.655"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MeterIcons338Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.239"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Dock337Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.234"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Appearance332Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "4.479"
+  }
+]

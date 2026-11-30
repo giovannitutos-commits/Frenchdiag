@@ -1,0 +1,30 @@
+[
+  {
+    "name": "br.com.frenchdiag.ui.Expressive340Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.DockGlass338Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Settings329Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.MeterIcons338UiTest",
+    "tests": "4",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  }
+]

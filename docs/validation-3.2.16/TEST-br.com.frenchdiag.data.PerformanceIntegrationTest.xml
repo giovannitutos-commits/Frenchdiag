@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.PerformanceIntegrationTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:26.477Z" hostname="062dd28c4224" time="17.03">
+  <properties/>
+  <testcase name="invalidReplyKeepsThePreviousSampleWithoutInventingItsTimestamp" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="0.476"/>
+  <testcase name="tpmsStartsOnOpenStopsOnCloseAndRestoresEngineReadings" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="2.925"/>
+  <testcase name="lateCallbackCannotRestoreTelemetryAfterDisconnect" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="0.311"/>
+  <testcase name="automaticFaultMonitoringAndTracingDoNotSwitchToOtherModules" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="6.435"/>
+  <testcase name="lateTpmsCallbackIsDroppedAfterClosingItsScreen" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="0.439"/>
+  <testcase name="recordingOnlyReadsExtraModulesAfterExplicitOptIn" classname="br.com.frenchdiag.data.PerformanceIntegrationTest" time="6.444"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

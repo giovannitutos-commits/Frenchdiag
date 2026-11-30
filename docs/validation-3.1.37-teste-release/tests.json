@@ -1,0 +1,51 @@
+[
+  {
+    "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.086"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Dock336Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.517"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Visual335Test",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.132"
+  },
+  {
+    "name": "br.com.frenchdiag.car.CarReleaseConfigurationTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.565"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Locales334Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.337"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Dock337Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.231"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Appearance332Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "3.94"
+  }
+]

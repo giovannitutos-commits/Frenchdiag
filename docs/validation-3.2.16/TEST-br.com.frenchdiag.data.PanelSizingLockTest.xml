@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.PanelSizingLockTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:26.461Z" hostname="062dd28c4224" time="0.01">
+  <properties/>
+  <testcase name="optimizationAndPresetsRespectLocks" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.01"/>
+  <testcase name="portraitWidePanelSupportsFourteenAndLeavingWideModeRestoresAnUsableGrid" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="oldIndividualAdjustmentsAreMigratedAndNewLayoutsRoundTrip" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="unlockingReturnsParameterToTheGlobalValue" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="presetWidthsAloneDoNotLockEveryParameterOnUpgrade" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="globalSizeChangesOnlyUnlockedParameters" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="lockedWidthsDoNotExpandWhenTheColumnCountChanges" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <testcase name="unlockedOverridesCannotAccidentallyIgnoreTheGlobalSize" classname="br.com.frenchdiag.data.PanelSizingLockTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

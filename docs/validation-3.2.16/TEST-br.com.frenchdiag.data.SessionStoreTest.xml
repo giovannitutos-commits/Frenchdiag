@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.SessionStoreTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:45.329Z" hostname="062dd28c4224" time="0.008">
+  <properties/>
+  <testcase name="creationDateIsStableWhenRecordingModifiesTheFile" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.002"/>
+  <testcase name="originalDateTimeHeadersCanChangeWithinLog" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.001"/>
+  <testcase name="cannotDeleteActiveSession" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.001"/>
+  <testcase name="quotedCsvRoundTrip" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.0"/>
+  <testcase name="recordsKeepSeparateSessionsAndRejectPathTraversal" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.003"/>
+  <testcase name="importsLegacyAndCalculatesStatsWithoutInventingUnits" classname="br.com.frenchdiag.data.SessionStoreTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

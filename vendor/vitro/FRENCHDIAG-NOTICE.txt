@@ -1,0 +1,1 @@
+Vitro, itshedimisawi/vitro, Apache-2.0. Source attachment vitro-main.zip, revision 3384d0432dc2a7fe69804873f607af941c2d1088. Android/Compose compatibility module retained from the previously compiled integration. Used only for optional glass on the main parameter panel; highlight and shadow are disabled to avoid decorative borders.

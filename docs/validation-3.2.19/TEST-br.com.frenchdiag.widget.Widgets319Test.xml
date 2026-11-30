@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.widget.Widgets319Test" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-11-25T19:32:45.593Z" hostname="cb7bbb5c7b45" time="1.995">
+  <properties/>
+  <testcase name="allWidgetReceiversAndConfigurationAreDeclared" classname="br.com.frenchdiag.widget.Widgets319Test" time="1.585"/>
+  <testcase name="monitorRendersRetainedValuesAndOpensPanelWithoutConnecting" classname="br.com.frenchdiag.widget.Widgets319Test" time="0.268"/>
+  <testcase name="favoritesAreIndependentBoundedAndCanBeEmpty" classname="br.com.frenchdiag.widget.Widgets319Test" time="0.141"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

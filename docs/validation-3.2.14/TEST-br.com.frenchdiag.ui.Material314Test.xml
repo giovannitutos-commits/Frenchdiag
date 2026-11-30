@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.ui.Material314Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:05:27.223Z" hostname="062dd28c4224" time="8.36">
+  <properties/>
+  <testcase name="selectionStaysAboveLabelsAndNavigationWorksForEveryStyleAndTheme" classname="br.com.frenchdiag.ui.Material314Test" time="8.36"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[Invalid ID 0x00000000.
+]]></system-err>
+</testsuite>

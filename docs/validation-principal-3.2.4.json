@@ -1,0 +1,288 @@
+{
+  "version": "3.2.4",
+  "versionCode": 94,
+  "package": "br.com.frenchdiag",
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.ui.Chrome323Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterIcons338Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterPosition350UiTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterCustomization342Test",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterBoardImagesTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.LayoutFilesTest",
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MetersUiTest",
+      "tests": 6,
+      "failures": 5,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.Orientation324Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.GaugePollingTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.CustomMetersTest",
+      "tests": 7,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterFrameTest",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterExtrema343Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Board324UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterCustom348Test",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.ColumnsPanelUiTest",
+      "tests": 9,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterLayout345Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterBar351UiTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.LandscapePanelTest",
+      "tests": 7,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.FreeMeterCanvasTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Interaction321Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterEditor346Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MetersTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterScale346Test",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterIcons338UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.FreeMeterLayoutTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.GameMeters342Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.MeterStyleTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterCustom348UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 125,
+  "targeted_tests_passed": 8,
+  "broader_test_failures": [
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.MetersUiTest",
+      "test": "landscapeAlignsAllThreeDialsWithAndWithoutSignal",
+      "message": "java.lang.AssertionError: expected:<193.5.dp> but was:<193.0.dp>"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.MetersUiTest",
+      "test": "preferencesStayWithEcuAndReadingsUseChosenUnitsAndPrecision",
+      "message": "java.lang.AssertionError: expected:<1.8> but was:<0.78675>"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.MetersUiTest",
+      "test": "editorChangesOnlyChosenSlotAndKeepsItsColorAndScale",
+      "message": "java.lang.AssertionError: Failed to inject touch input.\nReason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'choose_meter_parameter')\n"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.MetersUiTest",
+      "test": "dockLabelIsCompleteEvenWithLargeFonts",
+      "message": "java.lang.AssertionError: Assert failed: The component with Text + InputText + EditableText contains 'Medidores' (ignoreCase: false) is not displayed!"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.MetersUiTest",
+      "test": "largeFontsAndLongTitlesKeepTheCenterLargerAndAllowScrolling",
+      "message": "java.lang.AssertionError: expected:<155.5.dp> but was:<169.0.dp>"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.CustomMetersTest",
+      "test": "eachMeterEditorHasLivePreview",
+      "message": "java.lang.AssertionError: Action performScrollTo() failed.\nReason: Expected exactly '1' node but found '2' nodes that satisfy: (Text + InputText + EditableText contains 'Ponteiro' (ignoreCase: false))\nNodes found:\n1) Node #3122 at (l=12.0, t=458.0, r=192.0, b=490.0)px, Tag: 'meter_indicator_needle'\nFocused = 'false'\nRole = 'Checkbox'\nSelected = 'false'\nText = '[Ponteiro]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 24 siblings\n2) Node #3965 at (l=391.0, t=1159.0, r=523.0, b=1267.0)px, Tag: 'meter_style_needle'\nContentDescription = '[Arrefecimento]'\nFocused = 'false'\nProgressBarRangeInfo = 'ProgressBarRangeInfo(current=0.5, range=0.0..1.0, steps=0)'\nStateDescription = '70 °C'\nText = '[70, °C, Mín 0, Máx 70, Ponteiro]'\nActions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]\nMergeDescendants = 'true'\nHas 21 siblings\n"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.CustomMetersTest",
+      "test": "vacuumSwitchPersistsTheRelativeScaleOnlyForChosenTurboSlot",
+      "message": "java.lang.AssertionError: Action performScrollTo() failed.\nReason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'meter_show_vacuum')\n"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.ColumnsPanelUiTest",
+      "test": "optimizeSpaceKeepsFourChosenColumnsAndUsesMinimumValueSize",
+      "message": "java.lang.AssertionError: expected:<16> but was:<null>"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.LandscapePanelTest",
+      "test": "stripsKeepChosenColumnsAndIncompleteRowCellWidth",
+      "message": "java.lang.AssertionError: expected:<265.33334> but was:<263.0>"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.LandscapePanelTest",
+      "test": "orientationChangesRestoreThePortraitLayoutWithoutSavingPreferences",
+      "message": "java.lang.AssertionError"
+    },
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.LandscapePanelTest",
+      "test": "landscapeKeepsThreeChosenColumnsAndValuesUnitsAndExtrema",
+      "message": "java.lang.AssertionError: Assert failed: The component with TestTag = 'panel_Sensor 18_card' is not displayed!"
+    }
+  ],
+  "same_signer_as_3_2_3": true,
+  "signer": "Signer #1 certificate SHA-256 digest: 4467427b1fc70021135ce5c0be6379cb06ba8557096d5cd73fe599cc141d7cc2",
+  "apk": {
+    "apk": "FrenchDiag-3.2.4.apk",
+    "sha256": "682851347c5ba824fef447c628ff01bdbe7d4dc4a5a665872a203b893e6c2fd0",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 33044,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "source_main_sha256": "978c886b5c9a8f5d80fae48d6000b6d5f6d198eb2de82c27fbb641b3d8ab4744",
+  "backup_sha256": "90de038c5b19c3f7295f664af7110d90a1b7da29f8e5d02c0e20b0c20b7bbb95",
+  "vehicle_or_physical_device_tested": false,
+  "limitations": [
+    "11 testes de interface da verificação ampliada falharam; veja broader_test_failures",
+    "Gráfico ao vivo limitado às 600 amostras efetivamente retidas por canal",
+    "DTC na dock mostra códigos conhecidos, não uma varredura automática adicional",
+    "Sem teste em veículo físico",
+    "Downgrade direto do APK anterior pode ser bloqueado pelo Android; código anterior incluído no backup"
+  ]
+}

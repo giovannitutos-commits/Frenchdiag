@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.AutomaticTransmissionTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:01.500Z" hostname="062dd28c4224" time="0.011">
+  <properties/>
+  <testcase name="selectorSupportsDeclaredPrndCodesWithoutGuessingFromGearNumber" classname="br.com.frenchdiag.data.AutomaticTransmissionTest" time="0.01"/>
+  <testcase name="unrelatedProfilesAreNotProbedAndUnsupportedDidCanBeDisabled" classname="br.com.frenchdiag.data.AutomaticTransmissionTest" time="0.0"/>
+  <testcase name="selectorIsOptionalAndSeparateFromEngagedGear" classname="br.com.frenchdiag.data.AutomaticTransmissionTest" time="0.0"/>
+  <testcase name="sharedEngineGearNeutralAndReverseCannotDistinguishManualFromAutomatic" classname="br.com.frenchdiag.data.AutomaticTransmissionTest" time="0.0"/>
+  <testcase name="recognitionRequiresFreshPrndFromASelectorNotAnEngagedGearNumber" classname="br.com.frenchdiag.data.AutomaticTransmissionTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

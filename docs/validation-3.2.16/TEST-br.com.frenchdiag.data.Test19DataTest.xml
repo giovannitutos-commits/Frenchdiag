@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.Test19DataTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:45.528Z" hostname="062dd28c4224" time="0.308">
+  <properties/>
+  <testcase name="failedFramesNeitherRefreshOldSamplesNorKeepExpiredOnes" classname="br.com.frenchdiag.data.Test19DataTest" time="0.079"/>
+  <testcase name="batchingPreservesProfilesAcquisitionTimesAndStaleQuality" classname="br.com.frenchdiag.data.Test19DataTest" time="0.081"/>
+  <testcase name="freshnessIsExplicitForRpmOrdinaryAndTpms" classname="br.com.frenchdiag.data.Test19DataTest" time="0.074"/>
+  <testcase name="economyNeverSlowsVisibleUiOrConfiguredAlarms" classname="br.com.frenchdiag.data.Test19DataTest" time="0.074"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

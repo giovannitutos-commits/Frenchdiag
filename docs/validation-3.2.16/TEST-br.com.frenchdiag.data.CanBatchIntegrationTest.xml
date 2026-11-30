@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.CanBatchIntegrationTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:01.513Z" hostname="062dd28c4224" time="2.831">
+  <properties/>
+  <testcase name="dashboardPublishesBatchedRpmCoolantAndSpeedFromActualSocket" classname="br.com.frenchdiag.data.CanBatchIntegrationTest" time="0.312"/>
+  <testcase name="med1742CatalogUsesSevenSharedLocalBlocksAndDoesNotQualifyForDidBatching" classname="br.com.frenchdiag.data.CanBatchIntegrationTest" time="0.114"/>
+  <testcase name="rejectedBatchesRecoverOnSameSocketAndAreNotRetried" classname="br.com.frenchdiag.data.CanBatchIntegrationTest" time="0.642"/>
+  <testcase name="psaSessionBatchesUdsDidsButKeepsOtherCommandsIndividual" classname="br.com.frenchdiag.data.CanBatchIntegrationTest" time="0.334"/>
+  <testcase name="timedOutBatchMustRecoverPromptBeforeIndividualRetryAndDiscardDelayedData" classname="br.com.frenchdiag.data.CanBatchIntegrationTest" time="1.429"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

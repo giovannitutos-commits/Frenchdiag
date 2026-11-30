@@ -1,0 +1,34 @@
+{
+  "version": "3.2.18",
+  "versionCode": 108,
+  "package": "br.com.frenchdiag",
+  "build": "assembleRelease successful",
+  "tests": [
+    {
+      "suite": "br.com.frenchdiag.data.PanelSizingLockTest",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.data.FreeMeterLayoutTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.ui.Usability318Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    },
+    {
+      "suite": "br.com.frenchdiag.data.DtcGuide318Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0
+    }
+  ],
+  "physicalVehicleTest": false,
+  "apk_sha256": "0629cb1660896e9c28d47c43fd37983908cec61415938bdb038b9d627bab3aed"
+}

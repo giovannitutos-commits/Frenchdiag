@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.CanReadBatchTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:04.346Z" hostname="062dd28c4224" time="0.029">
+  <properties/>
+  <testcase name="rejectedExtraPollDoesNotChangeSchedulingAndBackoffIsHonored" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.002"/>
+  <testcase name="udsDidsAreSplitUsingLearnedLengthsIncludingIdentifierBytesInsideData" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.019"/>
+  <testcase name="learnsTwoSinglesThenReplacesThreeExchangesWithOneWithoutChangingValues" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.002"/>
+  <testcase name="batchingDoesNotStarveAlternateParametersInOddSizedLists" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.0"/>
+  <testcase name="disabledConnectionsAndCancellationDoNotProbeOrRetry" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.001"/>
+  <testcase name="brokenTransportPropagatesAndCannotBeRetriedAsIfPromptWereSynchronized" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.001"/>
+  <testcase name="neverBatchesLocalBlocksDiagnosticsOrWritesAndNeverLearnsIncompleteOrVariableReplies" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.001"/>
+  <testcase name="malformedAmbiguousNegativeAndPartialBatchesFallBackWithoutPublishingPartialData" classname="br.com.frenchdiag.data.CanReadBatchTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

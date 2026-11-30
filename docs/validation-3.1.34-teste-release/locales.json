@@ -1,0 +1,32 @@
+{
+  "en-US": {
+    "ui": 1968,
+    "catalog": 5776,
+    "missing": 0,
+    "invalid_placeholders": 0
+  },
+  "es-ES": {
+    "ui": 1980,
+    "catalog": 5776,
+    "missing": 0,
+    "invalid_placeholders": 0
+  },
+  "fr-FR": {
+    "ui": 1980,
+    "catalog": 5776,
+    "missing": 0,
+    "invalid_placeholders": 0
+  },
+  "de-DE": {
+    "ui": 1980,
+    "catalog": 5776,
+    "missing": 0,
+    "invalid_placeholders": 0
+  },
+  "it-IT": {
+    "ui": 1980,
+    "catalog": 5776,
+    "missing": 0,
+    "invalid_placeholders": 0
+  }
+}

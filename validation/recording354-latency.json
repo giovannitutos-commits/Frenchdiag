@@ -1,0 +1,12 @@
+{
+  "kind": "serial-transport-simulation-not-vehicle-measurement",
+  "foreground_cost_ms": 50,
+  "baseline_mean_gap_ms": 50,
+  "equal_cost_all_mean_gap_ms": 66.65555185061687,
+  "equal_cost_all_max_gap_ms": 100,
+  "slow_hidden_cost_ms": 200,
+  "slow_hidden_all_mean_gap_ms": 116.6222074024675,
+  "slow_hidden_all_max_gap_ms": 250,
+  "profile_parameters": 62,
+  "profile_command_groups": 8
+}

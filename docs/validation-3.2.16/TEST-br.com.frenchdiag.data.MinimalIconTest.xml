@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.MinimalIconTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:40:39.487Z" hostname="062dd28c4224" time="3.14">
+  <properties/>
+  <testcase name="everyLauncherAliasHasTheNewAdaptiveAndMonochromeSymbol" classname="br.com.frenchdiag.data.MinimalIconTest" time="3.14"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

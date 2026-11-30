@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.ObdTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:16.108Z" hostname="062dd28c4224" time="0.001">
+  <properties/>
+  <testcase name="missingAndTruncatedValuesRemainUnknown" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="parsesMultiLineAndMultipleEcuCodes" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="canDtcCountIsNotMistakenForCode" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="parsesRpmWithElmNoiseAndEcho" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="timeoutIsNotPresentedAsNoFaults" classname="br.com.frenchdiag.data.ObdTest" time="0.001"/>
+  <testcase name="legacyDtcHasNoCanCountByte" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="supportedPidsRespectBitmapOrderAndBase" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <testcase name="decodesScaleAndSignedOffset" classname="br.com.frenchdiag.data.ObdTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

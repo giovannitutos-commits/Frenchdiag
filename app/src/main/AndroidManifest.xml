@@ -1,0 +1,889 @@
+<?xml version='1.0' encoding='utf-8'?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation" />
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <application android:name="br.com.frenchdiag.FrenchDiagApplication" android:label="FrenchDiag" android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher" android:theme="@style/AppTheme" android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/test_data_extraction_rules" android:supportsRtl="true">
+        <activity android:enableOnBackInvokedCallback="true" android:name="br.com.frenchdiag.MainActivity" android:supportsPictureInPicture="true" android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout" android:exported="true" android:windowSoftInputMode="adjustResize">
+            </activity>
+        <service android:name="br.com.frenchdiag.ObdConnectionService" android:exported="false" android:foregroundServiceType="connectedDevice|location" android:stopWithTask="false"/>
+        <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.files" android:exported="false" android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/file_paths" />
+        </provider>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon0L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_0_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon0D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="true" android:exported="true" android:icon="@mipmap/launcher_0_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon1L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_1_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon1D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_1_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon2L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_2_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon2D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_2_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon3L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_3_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon3D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_3_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon4L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_4_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon4D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_4_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon5L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_5_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon5D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_5_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon6L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_6_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon6D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_6_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon7L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_7_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon7D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_7_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon8L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_8_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon8D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_8_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon9L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_9_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon9D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_9_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon10L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_10_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon10D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_10_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon11L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_11_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon11D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_11_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon12L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_12_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon12D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_12_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon13L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_13_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon13D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_13_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon14L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_14_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon14D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_14_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon15L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_15_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon15D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_15_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon16L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_16_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon16D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_16_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon17L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_17_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon17D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_17_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon18L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_18_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon18D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_18_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon19L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_19_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon19D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_19_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon20L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_20_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon20D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_20_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon21L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_21_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon21D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_21_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon22L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_22_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon22D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_22_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon23L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_23_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon23D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_23_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon24L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_24_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon24D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_24_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon25L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_25_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon25D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_25_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon26L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_26_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon26D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_26_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon27L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_27_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon27D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_27_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon28L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_28_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon28D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_28_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon29L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_29_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon29D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_29_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon30L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_30_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon30D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_30_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon31L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_31_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon31D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_31_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon32L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_32_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon32D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_32_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon33L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_33_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon33D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_33_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon34L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_34_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon34D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_34_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon35L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_35_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon35D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_35_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon36L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_36_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon36D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_36_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon37L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_37_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon37D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_37_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon38L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_38_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon38D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_38_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon39L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_39_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon39D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_39_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon40L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_40_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon40D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_40_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon41L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_41_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon41D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_41_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon42L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_42_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon42D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_42_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon43L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_43_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon43D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_43_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon44L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_44_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon44D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_44_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon45L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_45_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon45D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_45_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon46L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_46_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon46D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_46_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon47L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_47_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon47D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_47_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon48L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_48_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon48D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_48_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon49L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_49_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon49D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_49_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon50L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_50_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon50D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_50_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon51L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_51_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon51D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_51_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon52L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_52_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon52D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_52_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon53L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_53_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon53D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_53_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon54L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_54_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon54D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_54_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon55L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_55_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon55D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_55_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon56L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_56_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon56D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_56_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon57L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_57_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon57D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_57_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon58L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_58_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon58D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_58_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon59L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_59_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon59D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_59_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon60L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_60_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon60D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_60_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon61L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_61_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon61D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_61_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon62L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_62_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon62D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_62_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon63L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_63_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon63D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_63_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon64L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_64_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon64D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_64_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon65L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_65_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon65D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_65_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon66L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_66_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon66D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_66_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon67L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_67_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon67D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_67_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon68L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_68_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon68D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_68_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon69L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_69_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon69D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_69_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon70L" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_70_l" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias android:name="br.com.frenchdiag.launcher.Icon70D" android:targetActivity="br.com.frenchdiag.MainActivity" android:enabled="false" android:exported="true" android:icon="@mipmap/launcher_70_d" android:label="FrenchDiag">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc"/>
+        <meta-data android:name="androidx.car.app.minCarApiLevel" android:value="2"/>
+        <meta-data android:name="androidx.car.app.theme" android:resource="@style/FrenchDiagCarTheme"/>
+        <service android:name="br.com.frenchdiag.car.FrenchDiagCarService" android:exported="true" android:label="FrenchDiag" android:icon="@mipmap/ic_launcher" android:foregroundServiceType="connectedDevice">
+            <intent-filter><action android:name="androidx.car.app.CarAppService"/><category android:name="androidx.car.app.category.IOT"/></intent-filter>
+        </service>
+<activity android:name="br.com.frenchdiag.widget.WidgetConfigurationActivity" android:exported="true" android:theme="@style/AppTheme"/>
+<receiver android:name="br.com.frenchdiag.widget.CompactWidget" android:label="FrenchDiag · Compacto" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_compact319"/></receiver>
+<receiver android:name="br.com.frenchdiag.widget.MonitorWidget" android:label="FrenchDiag · Monitor" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_monitor319"/></receiver>
+<receiver android:name="br.com.frenchdiag.widget.SummaryWidget" android:label="FrenchDiag · Resumo" android:exported="false"><intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE"/></intent-filter><meta-data android:name="android.appwidget.provider" android:resource="@xml/widget_summary319"/></receiver>
+    </application>
+</manifest>

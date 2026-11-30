@@ -1,0 +1,7 @@
+FrenchDiag principal 3.2.23 / br.com.frenchdiag / código 113
+Build release e assinatura: aprovados.
+8 testes selecionados aprovados, 0 falhas/erros/ignorados.
+Cobertura: cinco destinos/configurações; tela estreita; persistência/migração; atalhos ocultos via Mais; reordenação e prévia imediata; prévia sem comandos de gravação real; indicador DTC de destino oculto; compatibilidade das preferências de transparência antigas e da lista customizada.
+O estilo visível é Expressive. Usa o novo visual com os mesmos parâmetros Vitro da Expressive anterior.
+Edição licenciada separada preservada, sem alterações nesta entrega.
+Limitação: vidro, fluidez e gestos ainda precisam ser conferidos no aparelho físico.

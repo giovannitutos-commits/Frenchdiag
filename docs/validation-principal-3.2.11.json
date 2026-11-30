@@ -1,0 +1,65 @@
+{
+  "version": "3.2.11",
+  "versionCode": 101,
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.data.DtcMonitoringTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.DtcInterfaceTest",
+      "tests": 2,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.DtcPopup3211Test",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 13,
+  "targeted_tests_passed": 11,
+  "legacy_ui_failures": [
+    {
+      "suite": "TEST-br.com.frenchdiag.ui.DtcInterfaceTest",
+      "test": "textBadgeIsLeftOfTheEcuAndTappingOpensFaults",
+      "message": "java.lang.AssertionError: Failed: assertExists.\nReason: Expected exactly '1' node but could not find any node that satisfies: (TestTag = 'header_dtc')\n"
+    }
+  ],
+  "same_signer_as_3_2_10": true,
+  "apk": {
+    "apk": "FrenchDiag-3.2.11.apk",
+    "sha256": "b2d6f3fd2691a6f39da807a18aba3ca9f8e4ae3dcbdc0d096a3e88b104c8698a",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 33077,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "vehicle_or_physical_device_tested": false,
+  "fps_measured": false,
+  "dtc_popup_duration_ms": 15000,
+  "dtc_popup_screens": [
+    "Painel",
+    "Cluster"
+  ],
+  "deletion": "Opens existing faults page; existing deletion confirmation preserved; no automatic clearing",
+  "limitations": [
+    "No physical device or vehicle test",
+    "Legacy DtcInterfaceTest header visibility assertion fails; recorded in legacy_ui_failures",
+    "Two initial DtcTargets349UiTest cases refer to the old dtc_target_4 selector and failed; not modified",
+    "Previous 11 broader UI test failures remain documented in validation-principal-3.2.4.json; not rerun or claimed fixed"
+  ]
+}

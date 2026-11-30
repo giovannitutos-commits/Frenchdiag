@@ -1,0 +1,1 @@
+<resources><color name="startup_background">#10140F</color><bool name="startup_light_bars">false</bool><drawable name="frenchdiag_system_splash">@drawable/frenchdiag_launch_dark</drawable></resources>

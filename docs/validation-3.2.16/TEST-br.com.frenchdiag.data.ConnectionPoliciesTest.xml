@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.ConnectionPoliciesTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:34.821Z" hostname="062dd28c4224" time="0.003">
+  <properties/>
+  <testcase name="multiFrameCountsUseOneHexDigitAndOversizedRepliesStayNormal" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.001"/>
+  <testcase name="writeCommandsAndFaultQueriesAreNeverAccelerated" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.0"/>
+  <testcase name="lossBeepHappensOnceUntilFreshDataReturns" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.001"/>
+  <testcase name="variableAndShortResponsesDoNotQualify" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.0"/>
+  <testcase name="pendingRepliesAndAnyFastFailureDisableTheOptimization" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.0"/>
+  <testcase name="fastModeWaitsForTwoCompleteIdenticalLengths" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.0"/>
+  <testcase name="retryDelaysAreBoundedAndNeverBusyLoop" classname="br.com.frenchdiag.data.ConnectionPoliciesTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

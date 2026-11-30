@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.SessionCatalog355Test" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:44.818Z" hostname="062dd28c4224" time="0.509">
+  <properties/>
+  <testcase name="exportAndMetadataRejectUnsafePathsAndEmptySelections" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.091"/>
+  <testcase name="titleAndNotesDoNotAlterCsvOrRecordingDate" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.092"/>
+  <testcase name="zipContainsEachCsvAndMetadataWithCollisionSafeNames" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.096"/>
+  <testcase name="metadataMissingOrDamagedDoesNotHideOldLogsAndDeleteRemovesIt" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.075"/>
+  <testcase name="filtersCombineNameNoteDatesAndHourAndSupportMidnight" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.076"/>
+  <testcase name="inclusiveLastMinuteAndAccentedSearchAreCorrect" classname="br.com.frenchdiag.data.SessionCatalog355Test" time="0.079"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

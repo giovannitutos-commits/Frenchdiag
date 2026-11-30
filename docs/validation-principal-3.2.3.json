@@ -1,0 +1,89 @@
+{
+  "version": "3.2.3",
+  "versionCode": 93,
+  "package": "br.com.frenchdiag",
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.ui.Chrome323Test",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.ExpressivePrincipal320Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.CustomMetersTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.HyperOsEffectsTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.ExitActivity320Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.RecordingScope354UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Experience320UiTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Interaction321Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 40,
+  "same_signer_as_3_2_2": true,
+  "signer": "Signer #1 certificate SHA-256 digest: 4467427b1fc70021135ce5c0be6379cb06ba8557096d5cd73fe599cc141d7cc2",
+  "apk": {
+    "apk": "FrenchDiag-3.2.3.apk",
+    "sha256": "ec3f73b2329b86d3c971f04160e4bb4697e0b4c4a3a0bbe6e1ccf36c38b06b10",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 32867,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "source_main_sha256": "aa9e5c413e67730e0a2ed403c1606d25c4afdc46f4ffbe57283a963b7cc743fe",
+  "backup_sha256": "e5a4d1a73cba0940abdc60111b282bc84d52b219fc11c20948591313e9cc8d0f",
+  "vehicle_or_physical_device_tested": false,
+  "limitations": [
+    "Gráfico ao vivo limitado às 600 amostras efetivamente retidas por canal",
+    "DTC na dock mostra códigos conhecidos, não uma varredura automática adicional",
+    "Sem teste em veículo físico",
+    "Downgrade direto do APK anterior pode ser bloqueado pelo Android; código anterior incluído no backup"
+  ]
+}

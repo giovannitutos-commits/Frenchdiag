@@ -1,0 +1,123 @@
+{
+  "version": "3.2.0",
+  "versionCode": 90,
+  "package": "br.com.frenchdiag",
+  "tests": [
+    {
+      "name": "br.com.frenchdiag.ui.ExpressivePrincipal320Test",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.MeterBoardImagesTest",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.TurboVacuumTest",
+      "tests": 7,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.PsaOperationsTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.Experience320Test",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.ExitActivity320Test",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.RecordingScope354UiTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.SessionCatalog355Test",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.DtcTargets349Test",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.SessionStoreTest",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Experience320UiTest",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.data.RecordingScope354Test",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "name": "br.com.frenchdiag.ui.StartupShiftTest",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "total_tests": 76,
+  "same_signer_as_3_1_55": true,
+  "signer": "Signer #1 certificate SHA-256 digest: 4467427b1fc70021135ce5c0be6379cb06ba8557096d5cd73fe599cc141d7cc2",
+  "apk": {
+    "apk": "FrenchDiag-3.2.0.apk",
+    "sha256": "b54b9a5747feaf0507cb25c027e9f3ece12f9886f601ce0abdfbfb97e1cb8489",
+    "dex_files": [
+      "classes.dex",
+      "classes2.dex",
+      "classes3.dex",
+      "classes4.dex"
+    ],
+    "unique_classes": 32844,
+    "duplicate_classes": 0,
+    "examples": {},
+    "passed": true
+  },
+  "source_main_sha256": "aed4c23c69492e1946c1a8946db1a077ce27e115b685fd84d2e40c6609289046",
+  "backup_sha256": "2f15bbc0eae6b01deabfe88f1b9ee8416204d7e598b1f0c1264941f7b30ccd39",
+  "vehicle_or_physical_device_tested": false,
+  "limitations": [
+    "ABS e BSI sem perfil de protocolo disponível",
+    "Gráfico ao vivo limitado às 600 amostras efetivamente retidas por canal",
+    "Downgrade direto do APK anterior pode ser bloqueado pelo Android; código anterior incluído no backup"
+  ]
+}

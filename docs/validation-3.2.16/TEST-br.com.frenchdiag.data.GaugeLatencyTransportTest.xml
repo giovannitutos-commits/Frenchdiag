@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.GaugeLatencyTransportTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:45.617Z" hostname="062dd28c4224" time="1.612">
+  <properties/>
+  <testcase name="liveGaugeLoopReadsOnlyItsSharedBlocksOnTheSameConnection" classname="br.com.frenchdiag.data.GaugeLatencyTransportTest" time="1.612"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

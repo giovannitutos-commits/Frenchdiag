@@ -1,0 +1,30 @@
+[
+  {
+    "name": "br.com.frenchdiag.data.MeterCustomization342Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MeterExtrema343Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.GameMeters342Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.FreeExtrema343Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "skipped": "0"
+  }
+]

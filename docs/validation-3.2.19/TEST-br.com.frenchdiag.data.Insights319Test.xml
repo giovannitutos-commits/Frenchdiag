@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.Insights319Test" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-11-25T19:32:38.022Z" hostname="cb7bbb5c7b45" time="0.017">
+  <properties/>
+  <testcase name="explanationDoesNotConfuseRegulatorPercentWithPressure" classname="br.com.frenchdiag.data.Insights319Test" time="0.002"/>
+  <testcase name="comparisonsRequireBothChannelsAndIdenticalUnits" classname="br.com.frenchdiag.data.Insights319Test" time="0.003"/>
+  <testcase name="partialResetsPreserveAlarmAndUnitSettings" classname="br.com.frenchdiag.data.Insights319Test" time="0.002"/>
+  <testcase name="clusterPartialResetKeepsOtherBoardAndInstruments" classname="br.com.frenchdiag.data.Insights319Test" time="0.006"/>
+  <testcase name="connectionDiagnosisUsesConfirmedTransportEvidence" classname="br.com.frenchdiag.data.Insights319Test" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

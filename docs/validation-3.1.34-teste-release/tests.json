@@ -1,0 +1,51 @@
+[
+  {
+    "name": "br.com.frenchdiag.ui.Locales334Test",
+    "tests": "1",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.445"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "1.785"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.Appearance332Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "5.864"
+  },
+  {
+    "name": "br.com.frenchdiag.ui.TelemetryPages334Test",
+    "tests": "3",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.935"
+  },
+  {
+    "name": "br.com.frenchdiag.data.GaugePollingTest",
+    "tests": "5",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.014"
+  },
+  {
+    "name": "br.com.frenchdiag.car.CarReleaseConfigurationTest",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "2.73"
+  },
+  {
+    "name": "br.com.frenchdiag.data.MotorVisibility334Test",
+    "tests": "2",
+    "failures": "0",
+    "errors": "0",
+    "time": "0.001"
+  }
+]

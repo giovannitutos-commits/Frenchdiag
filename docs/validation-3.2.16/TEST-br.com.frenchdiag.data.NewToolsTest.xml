@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.NewToolsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:15.734Z" hostname="062dd28c4224" time="0.372">
+  <properties/>
+  <testcase name="freezeFrameNeverConfusesLiveDataAndDistinguishesMissingFrame" classname="br.com.frenchdiag.data.NewToolsTest" time="0.085"/>
+  <testcase name="tripIntegratesOnlyCoveredIntervalsAndCalibratesFuel" classname="br.com.frenchdiag.data.NewToolsTest" time="0.088"/>
+  <testcase name="persistentTripsAndWorkshopCapturesRoundTripWithHonestComparison" classname="br.com.frenchdiag.data.NewToolsTest" time="0.11"/>
+  <testcase name="zeroSpeedMissingFuelAndInvalidGpsAreNotFabricated" classname="br.com.frenchdiag.data.NewToolsTest" time="0.089"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

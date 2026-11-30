@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.AuditRegressionTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:34:54.995Z" hostname="062dd28c4224" time="1.445">
+  <properties/>
+  <testcase name="udsSubtypeRemainsDistinctWhileLookingUpTheBaseDefinition" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.008"/>
+  <testcase name="csvMultilineAndQuotedDelimiterRoundTrip" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.01"/>
+  <testcase name="textOnlyGearAndValuesWithUnitsRemainRealChannels" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.009"/>
+  <testcase name="rejectsMissingDuplicateOutOfOrderAndWrongLengthFrames" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.003"/>
+  <testcase name="statisticsNeverCombineDifferentUnitsAndPeriodsUseAcquisitionTime" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.001"/>
+  <testcase name="missingFieldsCannotBecomeMaximumValuesAndSimpleLocalIdsAreStrict" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.002"/>
+  <testcase name="indexedPageReturnsStableRowsAndSnapshotHash" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.058"/>
+  <testcase name="excludesAgeMetadataAndRetainsUnitsAndText" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.003"/>
+  <testcase name="filteredPagesDoNotRepeatRowsWhenTheFirstMatchIsFarIntoTheFile" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.027"/>
+  <testcase name="largeImportStreamsBeyondOldTwentyMegabyteLimit" classname="br.com.frenchdiag.data.AuditRegressionTest" time="1.307"/>
+  <testcase name="technicalHelpHasEveryOriginalAssociation" classname="br.com.frenchdiag.data.AuditRegressionTest" time="0.017"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

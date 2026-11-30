@@ -1,0 +1,17 @@
+{
+  "apk": "app-debug.apk",
+  "sha256": "839e118b4bb856f40fb5fbccd49257a1dbb88c237864cc0256bda6e8f6a978c9",
+  "dex_files": [
+    "classes.dex",
+    "classes2.dex",
+    "classes3.dex",
+    "classes4.dex",
+    "classes5.dex",
+    "classes6.dex",
+    "classes7.dex"
+  ],
+  "unique_classes": 32514,
+  "duplicate_classes": 0,
+  "examples": {},
+  "passed": true
+}

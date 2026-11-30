@@ -1,0 +1,9 @@
+{
+  "source_apk_sha256": "11447fcb4ce7eb88d471363e68dfd829023374a68817ad75ca8227dd93879ae6",
+  "source": "Catálogo técnico de diagnóstico PSA",
+  "extractor": "JADX 1.5.6 + execução isolada das tabelas de ajuda (sem inicialização Android ou serviços do original)",
+  "profile_order": "profiles.json.bin, mesma ordem original k1.x",
+  "associations": 3067,
+  "distinct_texts": 437,
+  "asset_sha256": "3c10318fa91316a50ff6ba58a9c417df1f43988fcfcd3a56f75c64f88943dd89"
+}

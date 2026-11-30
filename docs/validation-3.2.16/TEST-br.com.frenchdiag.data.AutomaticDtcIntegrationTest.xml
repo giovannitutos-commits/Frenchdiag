@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.AutomaticDtcIntegrationTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:35:46.636Z" hostname="062dd28c4224" time="14.862">
+  <properties/>
+  <testcase name="movingObdVehicleUpdatesTheListPeriodicallyWithoutManualReadOrWrite" classname="br.com.frenchdiag.data.AutomaticDtcIntegrationTest" time="12.383"/>
+  <testcase name="psaReusesDiagnosticBlockAndRetainsValidFaultsOnRejectedReply" classname="br.com.frenchdiag.data.AutomaticDtcIntegrationTest" time="2.479"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

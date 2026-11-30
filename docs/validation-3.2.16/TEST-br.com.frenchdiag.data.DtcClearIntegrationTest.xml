@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.DtcClearIntegrationTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:35.390Z" hostname="062dd28c4224" time="6.809">
+  <properties/>
+  <testcase name="standardObdClearAcceptsTheSingleByte44Confirmation" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="0.279"/>
+  <testcase name="liveEngineStillBlocksTheClearRequest" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="1.181"/>
+  <testcase name="med17LegacyClearAcceptsSingleByteConfirmationWithFreshZeroReadings" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="1.295"/>
+  <testcase name="movingVehicleStillBlocksTheClearRequest" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="1.071"/>
+  <testcase name="med17ClearSucceedsWithUnavailableStopTelemetryAndActualSingleByteUdsReply" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="1.397"/>
+  <testcase name="unconfirmedCallNeverQueuesAWrite" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="0.124"/>
+  <testcase name="ecuRefusalNeverErasesDisplayedFaultsOrClaimsSuccess" classname="br.com.frenchdiag.data.DtcClearIntegrationTest" time="1.461"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

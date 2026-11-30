@@ -1,0 +1,5 @@
+Adapted from Material 3 Expressive Catalog by MetichaHQ / Cavin.
+https://github.com/meticha/material-3-expressive-catalog
+Revision: d62dfcca3b833e7a0e658c3c2283865b663cf133
+Apache License 2.0; see Meticha-Catalog-LICENSE.txt.
+Adaptations: FrenchDiag navigation, dashboard actions, selections, reports, progress and responsive layouts.

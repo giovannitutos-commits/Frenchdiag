@@ -1,0 +1,676 @@
+{
+  "Add": {
+    "archive_path": "material-design-icons-4.0.0/src/content/add/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "AddChart": {
+    "archive_path": "material-design-icons-4.0.0/src/editor/insert_chart/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ArrowBack": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/arrow_back/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ArrowDownward": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/arrow_downward/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ArrowUpward": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/arrow_upward/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Assessment": {
+    "archive_path": "material-design-icons-4.0.0/src/action/assessment/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Backup": {
+    "archive_path": "material-design-icons-4.0.0/src/action/backup/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "BarChart": {
+    "archive_path": "material-design-icons-4.0.0/src/editor/bar_chart/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "BatteryChargingFull": {
+    "archive_path": "material-design-icons-4.0.0/src/device/battery_charging_full/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Bluetooth": {
+    "archive_path": "material-design-icons-4.0.0/src/device/bluetooth/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "BluetoothConnected": {
+    "archive_path": "material-design-icons-4.0.0/src/device/bluetooth_connected/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "BlurOn": {
+    "archive_path": "material-design-icons-4.0.0/src/image/blur_on/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Build": {
+    "archive_path": "material-design-icons-4.0.0/src/action/build/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Check": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/check/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ChevronRight": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/chevron_right/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Close": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/close/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Colorize": {
+    "archive_path": "material-design-icons-4.0.0/src/image/colorize/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Compress": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/unfold_less/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "DarkMode": {
+    "archive_path": "material-design-icons-4.0.0/src/image/brightness_3/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Dashboard": {
+    "archive_path": "material-design-icons-4.0.0/src/action/dashboard/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "DashboardCustomize": {
+    "archive_path": "material-design-icons-4.0.0/src/action/dashboard/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Delete": {
+    "archive_path": "material-design-icons-4.0.0/src/action/delete/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "DeleteSweep": {
+    "archive_path": "material-design-icons-4.0.0/src/content/delete_sweep/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Description": {
+    "archive_path": "material-design-icons-4.0.0/src/action/description/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "DeviceThermostat": {
+    "archive_path": "material-design-icons-4.0.0/src/device/thermostat/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "DirectionsCar": {
+    "archive_path": "material-design-icons-4.0.0/src/maps/directions_car/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Done": {
+    "archive_path": "material-design-icons-4.0.0/src/action/done/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Eco": {
+    "archive_path": "material-design-icons-4.0.0/src/action/eco/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "Edit": {
+    "archive_path": "material-design-icons-4.0.0/src/image/edit/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ErrorOutline": {
+    "archive_path": "material-design-icons-4.0.0/src/alert/error_outline/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ExpandLess": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/expand_less/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ExpandMore": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/expand_more/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "FactCheck": {
+    "archive_path": "material-design-icons-4.0.0/src/action/fact_check/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "FiberManualRecord": {
+    "archive_path": "material-design-icons-4.0.0/src/av/fiber_manual_record/materialiconsround/24px.svg",
+    "svg_elements": [
+      "circle",
+      "svg"
+    ]
+  },
+  "FileOpen": {
+    "archive_path": "material-design-icons-4.0.0/src/file/folder_open/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "FilterAlt": {
+    "archive_path": "material-design-icons-4.0.0/src/action/filter_alt/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "svg"
+    ]
+  },
+  "FilterList": {
+    "archive_path": "material-design-icons-4.0.0/src/content/filter_list/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Flag": {
+    "archive_path": "material-design-icons-4.0.0/src/content/flag/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "FlashOn": {
+    "archive_path": "material-design-icons-4.0.0/src/image/flash_on/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "GridOn": {
+    "archive_path": "material-design-icons-4.0.0/src/image/grid_on/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "HelpOutline": {
+    "archive_path": "material-design-icons-4.0.0/src/action/help_outline/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "History": {
+    "archive_path": "material-design-icons-4.0.0/src/action/history/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Image": {
+    "archive_path": "material-design-icons-4.0.0/src/image/image/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "IosShare": {
+    "archive_path": "material-design-icons-4.0.0/src/social/share/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "KeyboardArrowDown": {
+    "archive_path": "material-design-icons-4.0.0/src/hardware/keyboard_arrow_down/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "KeyboardArrowUp": {
+    "archive_path": "material-design-icons-4.0.0/src/hardware/keyboard_arrow_up/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Link": {
+    "archive_path": "material-design-icons-4.0.0/src/content/link/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "LinkOff": {
+    "archive_path": "material-design-icons-4.0.0/src/content/link_off/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ListAlt": {
+    "archive_path": "material-design-icons-4.0.0/src/communication/list_alt/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "LocalGasStation": {
+    "archive_path": "material-design-icons-4.0.0/src/maps/local_gas_station/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Lock": {
+    "archive_path": "material-design-icons-4.0.0/src/action/lock/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "svg"
+    ]
+  },
+  "LockOpen": {
+    "archive_path": "material-design-icons-4.0.0/src/action/lock_open/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Memory": {
+    "archive_path": "material-design-icons-4.0.0/src/hardware/memory/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "MoreVert": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/more_vert/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "NotificationsActive": {
+    "archive_path": "material-design-icons-4.0.0/src/social/notifications_active/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "NotificationsNone": {
+    "archive_path": "material-design-icons-4.0.0/src/social/notifications_none/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Opacity": {
+    "archive_path": "material-design-icons-4.0.0/src/action/opacity/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "OpenInFull": {
+    "archive_path": "material-design-icons-4.0.0/src/action/open_in_full/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "OpenWith": {
+    "archive_path": "material-design-icons-4.0.0/src/action/open_with/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Palette": {
+    "archive_path": "material-design-icons-4.0.0/src/image/palette/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Pause": {
+    "archive_path": "material-design-icons-4.0.0/src/av/pause/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "PictureAsPdf": {
+    "archive_path": "material-design-icons-4.0.0/src/image/picture_as_pdf/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "PictureInPicture": {
+    "archive_path": "material-design-icons-4.0.0/src/action/picture_in_picture/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "PlayArrow": {
+    "archive_path": "material-design-icons-4.0.0/src/av/play_arrow/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "PlaylistAddCheck": {
+    "archive_path": "material-design-icons-4.0.0/src/av/playlist_add_check/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "PushPin": {
+    "archive_path": "material-design-icons-4.0.0/src/content/push_pin/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "RadioButtonChecked": {
+    "archive_path": "material-design-icons-4.0.0/src/toggle/radio_button_checked/materialiconsround/24px.svg",
+    "svg_elements": [
+      "circle",
+      "path",
+      "svg"
+    ]
+  },
+  "ReceiptLong": {
+    "archive_path": "material-design-icons-4.0.0/src/image/receipt_long/materialiconsround/24px.svg",
+    "svg_elements": [
+      "circle",
+      "g",
+      "path",
+      "svg"
+    ]
+  },
+  "Remove": {
+    "archive_path": "material-design-icons-4.0.0/src/content/remove/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "RestartAlt": {
+    "archive_path": "material-design-icons-4.0.0/src/navigation/refresh/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Route": {
+    "archive_path": "material-design-icons-4.0.0/src/maps/alt_route/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "Save": {
+    "archive_path": "material-design-icons-4.0.0/src/content/save/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Schedule": {
+    "archive_path": "material-design-icons-4.0.0/src/action/schedule/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "School": {
+    "archive_path": "material-design-icons-4.0.0/src/social/school/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Search": {
+    "archive_path": "material-design-icons-4.0.0/src/action/search/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Settings": {
+    "archive_path": "material-design-icons-4.0.0/src/action/settings/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ShowChart": {
+    "archive_path": "material-design-icons-4.0.0/src/editor/show_chart/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Speed": {
+    "archive_path": "material-design-icons-4.0.0/src/av/speed/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "StopCircle": {
+    "archive_path": "material-design-icons-4.0.0/src/av/stop_circle/materialiconsround/24px.svg",
+    "svg_elements": [
+      "g",
+      "path",
+      "rect",
+      "svg"
+    ]
+  },
+  "Straighten": {
+    "archive_path": "material-design-icons-4.0.0/src/image/straighten/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Sync": {
+    "archive_path": "material-design-icons-4.0.0/src/notification/sync/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Terminal": {
+    "archive_path": "material-design-icons-4.0.0/src/action/code/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "TextFields": {
+    "archive_path": "material-design-icons-4.0.0/src/editor/text_fields/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Thermostat": {
+    "archive_path": "material-design-icons-4.0.0/src/device/thermostat/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "TireRepair": {
+    "archive_path": "material-design-icons-4.0.0/src/action/build/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Toys": {
+    "archive_path": "material-design-icons-4.0.0/src/hardware/toys/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Traffic": {
+    "archive_path": "material-design-icons-4.0.0/src/maps/traffic/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Tune": {
+    "archive_path": "material-design-icons-4.0.0/src/image/tune/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Vibration": {
+    "archive_path": "material-design-icons-4.0.0/src/notification/vibration/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "ViewQuilt": {
+    "archive_path": "material-design-icons-4.0.0/src/action/view_quilt/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Wallpaper": {
+    "archive_path": "material-design-icons-4.0.0/src/device/wallpaper/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Warning": {
+    "archive_path": "material-design-icons-4.0.0/src/alert/warning/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "WarningAmber": {
+    "archive_path": "material-design-icons-4.0.0/src/alert/warning_amber/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  },
+  "Wifi": {
+    "archive_path": "material-design-icons-4.0.0/src/notification/wifi/materialiconsround/24px.svg",
+    "svg_elements": [
+      "path",
+      "svg"
+    ]
+  }
+}

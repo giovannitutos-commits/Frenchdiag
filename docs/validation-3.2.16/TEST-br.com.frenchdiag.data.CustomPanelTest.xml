@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.CustomPanelTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:40:38.260Z" hostname="062dd28c4224" time="0.011">
+  <properties/>
+  <testcase name="extremaAccumulateOnlyValidSamplesAndResetStartsANewWindow" classname="br.com.frenchdiag.data.CustomPanelTest" time="0.0"/>
+  <testcase name="densityPresetPreservesReadingsAndAlarmConfiguration" classname="br.com.frenchdiag.data.CustomPanelTest" time="0.002"/>
+  <testcase name="visualSettingsRoundTripAndOldSettingsRemainCompatible" classname="br.com.frenchdiag.data.CustomPanelTest" time="0.008"/>
+  <testcase name="referenceLayoutPutsPriorityCardsFirstWithoutDroppingAlarmConfiguration" classname="br.com.frenchdiag.data.CustomPanelTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.FreeMeterLayoutTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:45.212Z" hostname="062dd28c4224" time="0.034">
+  <properties/>
+  <testcase name="draggingAndResizingStayInsideTheScreenAndRespectOrientation" classname="br.com.frenchdiag.data.FreeMeterLayoutTest" time="0.0"/>
+  <testcase name="oldLayoutsHaveDefaultsAndAddingDoesNotMoveExistingWidgets" classname="br.com.frenchdiag.data.FreeMeterLayoutTest" time="0.008"/>
+  <testcase name="invalidCoordinatesCannotSilentlyBecomeAnImportedLayout" classname="br.com.frenchdiag.data.FreeMeterLayoutTest" time="0.008"/>
+  <testcase name="allStylesAndTwentyFourMixedWidgetsRoundTrip" classname="br.com.frenchdiag.data.FreeMeterLayoutTest" time="0.018"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

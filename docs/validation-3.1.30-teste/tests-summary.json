@@ -1,0 +1,28 @@
+{
+  "tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "suites": [
+    {
+      "name": "br.com.frenchdiag.ui.AppearanceCrashTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.data.LauncherIconTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    },
+    {
+      "name": "br.com.frenchdiag.ui.Settings329Test",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0"
+    }
+  ]
+}

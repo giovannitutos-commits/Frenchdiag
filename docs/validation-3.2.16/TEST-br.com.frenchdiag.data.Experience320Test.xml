@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.Experience320Test" tests="9" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:42.550Z" hostname="062dd28c4224" time="0.113">
+  <properties/>
+  <testcase name="nightScheduleAndPreferencesRoundTrip" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="triggerDoesNotUseStalePedal" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="tpmsNeedsHistoryRejectsOutOfOrderAndExpiresIt" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="terminalRejectsMultipleCommandsAndDistinguishesReadsFromChanges" classname="br.com.frenchdiag.data.Experience320Test" time="0.0"/>
+  <testcase name="chartReadsWholeSessionKeepsSpikesGapsAndExportsBothFormats" classname="br.com.frenchdiag.data.Experience320Test" time="0.107"/>
+  <testcase name="boardCoordinatesSnapToNeighborsWithoutEscapingCanvas" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="detachedLabelsAndResizeEdgesSnapInBoardCoordinates" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="automaticRecordingKeepsOnlyFiveSecondsAndStopsAfterTail" classname="br.com.frenchdiag.data.Experience320Test" time="0.001"/>
+  <testcase name="heldTriggerCannotCreateEndlessConsecutiveSessions" classname="br.com.frenchdiag.data.Experience320Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

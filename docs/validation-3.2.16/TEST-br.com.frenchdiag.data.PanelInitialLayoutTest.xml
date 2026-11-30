@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.PanelInitialLayoutTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:16.121Z" hostname="062dd28c4224" time="0.138">
+  <properties/>
+  <testcase name="firstUseIsCompactWithTwoColumnsAndMinimumValues" classname="br.com.frenchdiag.data.PanelInitialLayoutTest" time="0.068"/>
+  <testcase name="migrationNormalizesOldLayoutOnceAndPreservesLaterManualChoiceAndParameterStyles" classname="br.com.frenchdiag.data.PanelInitialLayoutTest" time="0.07"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

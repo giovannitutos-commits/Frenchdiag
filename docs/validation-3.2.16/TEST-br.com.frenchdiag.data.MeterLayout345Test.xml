@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.MeterLayout345Test" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:37:15.598Z" hostname="062dd28c4224" time="0.001">
+  <properties/>
+  <testcase name="existingLayoutsKeepOriginalIndicator" classname="br.com.frenchdiag.data.MeterLayout345Test" time="0.0"/>
+  <testcase name="rejectsInvalidScaleAndIndicator" classname="br.com.frenchdiag.data.MeterLayout345Test" time="0.0"/>
+  <testcase name="portableImagesAndIndependentIndicatorsSurviveRoundTrip" classname="br.com.frenchdiag.data.MeterLayout345Test" time="0.001"/>
+  <testcase name="invalidImportDoesNotBecomeDefaultLayout" classname="br.com.frenchdiag.data.MeterLayout345Test" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="br.com.frenchdiag.data.FullShiftTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-11-23T12:36:45.247Z" hostname="062dd28c4224" time="0.001">
+  <properties/>
+  <testcase name="alarmNewFieldsAndOldDefaults" classname="br.com.frenchdiag.data.FullShiftTest" time="0.001"/>
+  <testcase name="validatesRangesAndColors" classname="br.com.frenchdiag.data.FullShiftTest" time="0.0"/>
+  <testcase name="sharedTargetPreservesStrictOrderedColorBands" classname="br.com.frenchdiag.data.FullShiftTest" time="0.0"/>
+  <testcase name="persistenceAndLegacyLowTarget" classname="br.com.frenchdiag.data.FullShiftTest" time="0.0"/>
+  <testcase name="colorBoundariesAndMaximum" classname="br.com.frenchdiag.data.FullShiftTest" time="0.0"/>
+  <testcase name="missingOrStaleRpmHasNoColor" classname="br.com.frenchdiag.data.FullShiftTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
